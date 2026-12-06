@@ -27,9 +27,6 @@ bvid: BV1tBCMzhEaL
 前文提到几次重大火灾发生之后，救援方案都在通风问题上纠结，而且没有合理的解决方案。
 
 1999年的勃朗峰隧道火灾，其中一辆车上有8吨黄油，燃烧的热量散不了，导致核心灾区的温度上升到几千度，水泥烧成了沙子，岩石烧成了玻璃。
-
-> **校对注：** 公开资料记载，起火卡车装有约 8 吨人造黄油和 12 吨面粉，隧道温度达到约 1,000℃；报道记载的是沥青路面烧成灰土、洞壁石板和顶板混凝土脱落，未支持“几千度”及“岩石烧成玻璃”的说法。原稿保留节目原话。[《勃朗峰隧道惨剧》](https://cn.govopendata.com/renminribao/1999/04/13/7/)；[交通研究委员会报告《Making Transportation Tunnels Safe and Secure》](https://www.trb.org/publications/nchrp/nchrp_rpt_525v12.pdf#page=36)
-
 2001年的圣哥达隧道火灾，有一辆运轮胎的卡车起火了，车上的橡胶燃烧。救援结束的时候，周围汽车上的钢铁都融化。[交通研究委员会报告《Making Transportation Tunnels Safe and Secure》](https://www.trb.org/publications/nchrp/nchrp_rpt_525v12.pdf#page=36)
 
 中国东北以后的定位是半农业地区，海南也是农业再加上橡胶种植园，这两个地方都出产大量的油脂和糖类产品。如果中国修了渤海隧道或者是琼州海峡隧道，允许这些隧道运农产品，那就很难控制风险；如果农产品和橡胶都不允许运，这个隧道的经济性也很值得怀疑。
