@@ -4,6 +4,10 @@ description: "日本动漫走向世界的原因"
 tags: []
 date: 1795517411
 bvid: BV11syfzKELD
+ytid: iJuUMsyld1k
+index: "1135"
+text_source: asr
+proofread: true
 ---
 ### 每年300亿美元 日本动漫做对了什么
 
