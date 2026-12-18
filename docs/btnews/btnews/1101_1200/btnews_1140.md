@@ -5,6 +5,10 @@ description: "1 福建高速隧道火灾
 tags: []
 date: 1796553670
 bvid: BV1tBCMzhEaL
+ytid: b9ss3aSV1uM
+index: "1140"
+text_source: asr
+proofread: true
 ---
 ### 1. 福建高速隧道火灾
 
