@@ -1,14 +1,20 @@
 ---
-title: 【睡前消息1009】2025全年盘点（中 国际部分）
-date: 1769165254
-category: btnews
+title: 睡前消息1009期文稿：2025全年盘点（中 国际部分）
+date: 2026-01-24T23:36:16+08:00
+index: "1009"
 description: 例行年度盘点
-tags: []
-index: '1009'
+tag: []
 bvid: BV1iWzMBjEaC
-ytid: ''
-wx_mp: true
+wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510355&idx=1&sn=d8edcc9452e33e6c4ea71d721768d0d9&chksm=c2d7621df5a0eb0b46eefc945f4d43220d8e7b05310c6f62eb9e67c633674c88f1bf1127de13
+text_source: wechat
 ---
+
+点击下图观看视频
+
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1009/images/01.webp)
+
+Mini program embed: open the source article.
+
 
 
 
@@ -41,9 +47,7 @@ wx_mp: true
 
 巴拿马运河有5个港口，其中2个是李嘉诚公司运营。2月份传出消息，因为特朗普施压，巴拿马政府考虑取消李嘉诚的经营权。
 
-![btnews_1009_1](https://storage.mdark.org/btnews/btnews/1001_1100/1009/btnews_1009_1.webp)
-
-
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1009/images/02.webp)
 
 3月份李嘉诚公司发布公告，准备按190亿美元的价格，把港口运营权卖给贝莱德财团。
 
@@ -81,9 +85,7 @@ wx_mp: true
 
 另一方面，日本自己也确实努力向国内外证明自己。7月，一批福岛核事故土壤，经过去污染处理以后，送进了首相官邸再利用。
 
-![btnews_1009_2](https://storage.mdark.org/btnews/btnews/1001_1100/1009/btnews_1009_2.webp)
-
-
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1009/images/03.webp)
 
 11月7日，外交部正式确认，中国进口了一批日本扇贝。
 
@@ -125,9 +127,7 @@ wx_mp: true
 
 9月底，俾路支的一个军事基地又发生爆炸，造成10人死亡、33人受伤。
 
-![btnews_1009_3](https://storage.mdark.org/btnews/btnews/1001_1100/1009/btnews_1009_3.webp)
-
-
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1009/images/04.webp)
 
 11月，巴基斯坦首都法院附近，再次发生爆炸，造成11人死亡。
 
@@ -145,9 +145,7 @@ wx_mp: true
 
 去年2月，缅北明家诈骗集团案件在浙江温州开审。明家从赌博和诈骗中得到上百亿财富，造成14名中国公民死亡。
 
-![btnews_1009_4](https://storage.mdark.org/btnews/btnews/1001_1100/1009/btnews_1009_4.webp)
-
-
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1009/images/05.webp)
 
 同一个月，解放军南部战区组织了一批舰艇，到悉尼外海进行实弹演习。
 
@@ -169,9 +167,7 @@ wx_mp: true
 
 几乎同时，天齐锂业在智利的投资也出了问题。天齐锂业是全球最大盐湖运营公司SQM的股东。去年3月，SQM没有经过股东大会审议，强行推进公私合营，跟智利的一家国企成立合营公司，把核心锂业务交给了智利国企。天齐锂业随后提起诉讼，被当地法院驳回。
 
-![btnews_1009_5](https://storage.mdark.org/btnews/btnews/1001_1100/1009/btnews_1009_5.webp)
-
-
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1009/images/06.webp)
 
 2022年，铜陵有色金属公司在厄瓜多尔投资了一座铜矿，计划2026年初正式投产，预计年产量2620万吨。按照厄瓜多尔法律，正式投产之前，铜陵有色金属需要跟厄瓜多尔政府签订正式采矿协议。去年4月，厄瓜多尔新一届政府上台，频繁出现人员变动，协议到现在都没能签订。
 
@@ -217,9 +213,7 @@ wx_mp: true
 
 12月，莫斯科南部发生汽车爆炸，俄军总参谋部萨尔瓦罗夫中将死亡。
 
-![btnews_1009_6](https://storage.mdark.org/btnews/btnews/1001_1100/1009/btnews_1009_6.webp)
-
-
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1009/images/07.webp)
 
 到本期节目为止，俄乌战争长度已经明显超过了苏联二战的东线战争时间，不知道在普京有生之年能不能看到结果。
 
@@ -243,9 +237,7 @@ wx_mp: true
 
 1月3日，特朗普表示成功抓获委内瑞拉总统马杜罗及其夫人，马杜罗会在美国接受审判。
 
-![btnews_1009_7](https://storage.mdark.org/btnews/btnews/1001_1100/1009/btnews_1009_7.webp)
-
-
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1009/images/08.webp)
 
 委内瑞拉的政局变化，最难受的可能是古巴。被打死几十个雇佣军是小事，关键是来自委内瑞拉的廉价原油可能要没了。
 
@@ -281,9 +273,7 @@ wx_mp: true
 
 6月13日，以色列先给美国打前站，出动超过200架战机空袭伊朗，投下330多枚弹药，炸死伊朗总参谋长、革命卫队总司令，以及哈梅内伊的顾问。
 
-![btnews_1009_8](https://storage.mdark.org/btnews/btnews/1001_1100/1009/btnews_1009_8.webp)
-
-
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1009/images/09.webp)
 
 以色列这边也公布了战果，宣布袭击了至少10名伊朗核科学家，打击了多个伊朗核设施。伊朗方面承认，自己规模最大的铀浓缩设施受到袭击。
 
@@ -303,9 +293,7 @@ CNN分析卫星图像发现，伊朗福尔多核设施地表出现了6个巨大�
 
 1月份，苏丹内战有了新动向，两个军阀集团分别是苏丹武装部队和快速支援部队，都指责对方烧毁了首都的喀土穆的炼油厂。
 
-![btnews_1009_9](https://storage.mdark.org/btnews/btnews/1001_1100/1009/btnews_1009_9.webp)
-
-
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1009/images/10.webp)
 
 3月份，苏丹武装部队宣布，自己从快速支援部队手里夺回了总统府。
 
@@ -319,9 +307,7 @@ CNN分析卫星图像发现，伊朗福尔多核设施地表出现了6个巨大�
 
 戈马确实暂时停火了，卢旺达支持的刚果反政府武装扭头又占领了东部第二大城市布卡武。
 
-![btnews_1009_10](https://storage.mdark.org/btnews/btnews/1001_1100/1009/btnews_1009_10.webp)
-
-
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1009/images/11.webp)
 
 6月份，刚果东部莫巴地区被武装袭击，造成至少318人死亡。
 
