@@ -4,6 +4,10 @@ description: "分析当前新加坡统治秩序"
 tags: []
 date: 1794139571
 bvid: BV19uW76YE7B
+ytid: tL5q5Z_3xJo
+index: "1128"
+text_source: asr
+proofread: true
 ---
 ### 新加坡公务员加薪与延迟退休
 
