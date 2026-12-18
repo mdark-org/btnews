@@ -7,6 +7,7 @@ bvid: BV1cGksz8EyY
 ytid: NwZjrYK0rEY
 index: "1139"
 text_source: asr
+proofread: true
 ---
 ### 国民党2026“九合一”选举失败
 
