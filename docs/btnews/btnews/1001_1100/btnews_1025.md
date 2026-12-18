@@ -1,19 +1,17 @@
 ---
-title: 【睡前消息1025】144年的烂尾楼，做广告要学西班牙
-description: 巴塞罗那圣家教堂封顶。
-tags: []
-date: 1772805665
-category: btnews
+title: 睡前消息1025期文稿：144年的烂尾楼，做广告要学西班牙
+date: 2026-03-07T22:04:13+08:00
 index: "1025"
+description: 巴塞罗那圣家教堂封顶。
+tag: []
 bvid: BV1q7P4z8Eg3
-ytid: ""
-wx_mp: true
 wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510618&idx=1&sn=2485e427aa0e32668e7339d1a4bce7fa&chksm=c2d76114f5a0e802e08e34639c76acb8fdb18fd806e51a8a3ce3ef193c3e70a1936e521c5c87
+text_source: wechat
 ---
 
 
 
-![](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1025/images/01.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1025/images/01.webp)
 
 
 
@@ -33,7 +31,7 @@ wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510618&idx
 
 圣家堂建了144年，前100年可能是被动烂尾，一直在解决资金和技术问题。但是最近的几十年，我认为是故意烂尾，把烂尾做成名气，做成艺术，增加教堂的名气，也给整个西班牙的经济打广告。
 
-![](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1025/images/02.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1025/images/02.webp)
 
 按西班牙人自己给出的解释，圣家堂长期烂尾，和三个特征有关系。
 
@@ -101,7 +99,7 @@ wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510618&idx
 
 但是，现在的圣家堂，早就放弃了用石头做主要受力结构的原则，新建的倾斜立柱，内核是钢筋混凝土。上面的高塔，虽然还是用石头垒起来，但石头不需要人工精细打磨，直接在多轴机床上精确加工。每一块石头在垒上去之前，都在特定角度挖洞。垒到一起之后，有高强度的钢索穿过这些洞，在石头结构内部创造拉力，形成了整体刚性。这就是现代的预应力混凝土工艺。
 
-![](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1025/images/03.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1025/images/03.webp)
 
 此外，旋转楼梯的受力结构是不锈钢，顶部的大型十字架是钢桁架，圣家堂早就不是一个石头垒起来的艺术品了。再用古代工艺解释烂尾，根本说不通。
 
@@ -129,7 +127,7 @@ wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510618&idx
 
 2010年，iPhone 4‌开启智能手机时代，中国全面普及3g网络。这一年的圣家堂，正好也越过了重要历史节点，建好了大厅，安装了彩色玻璃，甚至还迎接了罗马教皇访问。就算是烂尾，起码也可以算是在施工的“烂尾楼”，可以拿出来给游客参观、拍照。
 
-![](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1025/images/04.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1025/images/04.webp)
 
 但在2010年之前，尤其是在20世纪中后期的大多数时间，圣家堂的形象和地位，都不是这个样子。这里我要分享个人的一点回忆。
 
@@ -141,7 +139,7 @@ wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510618&idx
 
 除此之外，当时西班牙还正在举办塞维利亚世博会，其他配套的宣传片还集中展示两座新型桥梁，一个是曲线的巴克·德·罗达桥，另一个是竖琴形状的阿拉米罗（略）大桥。
 
-![](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1025/images/05.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1025/images/05.webp)
 
 当时我周围的中国桥，主要材料还是石头和水泥，大多数没有明显超出赵州桥的水平。别说把桥体结构倾斜，平衡张力，拉住桥面的设计思路；就是把受力结构放到桥面以上的拉索结构都非常罕见。
 
@@ -163,7 +161,7 @@ wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510618&idx
 
 同样是1992年，西班牙第一条高铁投入运营，设备国产化比例很高，这也是向奥运会和世博会的游客展示技术，准备出口。现在西班牙是中国之外的世界第二高铁大国。
 
-![](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1025/images/06.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1025/images/06.webp)
 
 中国人现在对自己的基建能力有足够的自信，但从时间顺序上看，中国大量学习了西班牙经验，就连建筑形态都要仿效。1998北京奥运会前后，全国建了大量的基础设施，至少几十座桥复制了西班牙1992年展示的倾斜桥型。比如说长沙洪山大桥，就可以看做阿拉米罗（略）大桥的复刻版。
 
@@ -179,7 +177,7 @@ wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510618&idx
 
 作为工程和旅游双方面共享的广告标志，圣家堂的地位在1992年巴塞罗那奥运会之后快速提高，得到更多的西班牙宣传资源，也吸引了更多的游客。所有圣家堂的门票收入都用于继续建设，让圣家堂每年都更华丽，更夸张，完全不需要政府补贴，就有足够的建设资金。
 
-![](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1025/images/07.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1025/images/07.webp)
 
 2005年，在西班牙政府推动下，圣家堂已经完成的部分，被列入联合国《世界遗产名录》，这也是全世界唯一还在施工，就成为世界文化遗产的建筑。在西班牙政府看来，“正在施工”，就是圣家堂最大的特色之一。
 
@@ -245,7 +243,7 @@ wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510618&idx
 
 所以，高迪就把挂起来的绳子想象成反向的房顶受压结构，再在每个节点用绳子反向牵扯，模拟柱子对房顶的推力，最后如果能形成合理的形状，就可以把形状倒过来，变成房屋的受压结构。所以高迪的很多设计，只能做出可行的3d形状，没有严密的数据和截面图纸。
 
-![](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1025/images/08.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1025/images/08.webp)
 
 在计算机时代之前，类似的方法被一再使用。瑞士工程师海因茨·伊斯勒，冬天把泡水的布料挂在在户外，用拉力模拟反向的压力。布料在重力下自然下垂，再被寒冷的天气冻住，就是他反过来做受压薄壳结构的依据。
 
@@ -311,7 +309,7 @@ wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510618&idx
 
 我读大学的时候，住在当时中国最现代的宿舍楼，同济西南八楼，每个房间有洗手间和浴室，每个楼层有洗衣房、会客厅和图书室。这在20世纪的中国是超时代的生活方式，所以几乎每个月，我都会看到领导或者参观团来访，观察普通大学生的生活。
 
-![](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1025/images/09.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1025/images/09.webp)
 
 同时，当时的同济也是全国管理最宽松的大学。我经常一个星期只上20%的课，只要能凭自己的能力通过考试，也没人在乎我剩下的时间做什么。我现在能做媒体，还要感谢当时大学的宽松管理。我观察同届同学，差不多有一半的熟人，都在土木工程最顶峰的年代转型，进入其他行业发展，这都是大学宽松环境带来的发展自由。
 
