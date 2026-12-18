@@ -1,19 +1,17 @@
 ---
-title: 【睡前消息1024】奔袭丽江 滇西三城轨道交通纪
-description: 现场探访大理、丽江、香格里拉（迪庆）三地的轨道交通建设。
-tags: []
-date: 1772528633
-category: btnews
+title: 睡前消息1024期文稿：奔袭丽江 滇西三城轨道交通纪
+date: 2026-03-05T15:47:47+08:00
 index: "1024"
+description: 现场探访大理、丽江、香格里拉（迪庆）三地的轨道交通建设。
+tag: []
 bvid: BV1p9AozWEF2
-ytid: ""
-wx_mp: true
 wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510605&idx=1&sn=f360ae35d7fdc1c1ec949c310a093dd6&chksm=c2d76103f5a0e815dd68a527f4f37b4612aab4c05e0fff210e9b2a7d343558ec03a267360664
+text_source: wechat
 ---
 
 
 
-![](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1024/images/01.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1024/images/01.webp)
 
 
 
@@ -43,7 +41,7 @@ wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510605&idx
 
 这次我去了丽江、大理、香格里拉三个城市，再加上刚刚被国家叫停轨道交通建设的宁波，基础经济数据放到一起做了一张表。
 
-![](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1024/images/02.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1024/images/02.webp)
 
 很明显，如果滇西地区一定要建轨道交通，只有大理有尝试的资格，成功之后，其他两个城市才能考虑跟进。现在条件排在第二位的丽江强行插队，香格里拉直接超越昆明规划了轨道环线，都不可能成功。
 
@@ -57,7 +55,7 @@ wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510605&idx
 
 回头看滇西三城。大理不仅是其中最大的城市，也是受地形限制最严重的城市。丽江和香格里拉都在比较宽阔的山谷发展，城区整体上接近一个方块。
 
-![](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1024/images/03.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1024/images/03.webp)
 
 只有大理城区被苍山和洱海压缩，新城区已经是长条形状。同时，下关新城区和古城还形成了双子城效果，以较少的常住人口，形成相对集中的客流。所以还是前面的结论，如果一定要在滇西修轨道交通，那就在大理市先试试。我在大理古城和新城火车站之间没有看到任何建设痕迹，倒是在丽江郊区坐上了观光火车，这显然不合理。
 
@@ -87,7 +85,7 @@ wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510605&idx
 
 除了交通设施，观光火车还有另外一种定位选择，就是把乘车本身当成旅游项目。刚才大家看到了我的现场记录，火车采用了夸张的大落地窗，在风景好的地方会减速，确实有一点旅游项目的样子。丽江当初建设观光火车的时候，对外宣传，也说要对标瑞士的阿尔卑斯山观光列车。
 
-![](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1024/images/04.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1024/images/04.webp)
 
 但是，瑞士的观光列车，要从平地爬上雪线，在冰川之间穿行，为此要爬最大坡度9%的坡，用齿轨才能前进。这首先提供了极端的视觉体验，其次也确实排除了自驾旅游的竞争。如果一定要和瑞士的项目相提并论，应该用玉龙雪山的缆车，或者虎跳峡的徒步线路来对标。现在这个观光火车，只能开到雪山脚下，看到的风景和自驾没区别，所以不赚钱。
 
@@ -119,7 +117,7 @@ wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510605&idx
 
 但是，在第二代城市人口成为旅游主力之后，平民的旅游的目标也在变化。新一代游客出门，为的是休闲、放松，远离平时的繁忙工作，享受身心放松的假期。这时候再让他们和其他人挤在一起，忍受拥挤和高价，只为了在某个景点拍照，人家宁可换个地方度假了。
 
-![](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1024/images/05.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1024/images/05.webp)
 
 在私家汽车和租车公司普及之前，更换旅游路线没那么容易，铁路和主要公路两侧的景点，还有优先获取客流的机会。中铁建和丽江市投资观光火车，也是受到了上一代惯性思维的影响。
 
