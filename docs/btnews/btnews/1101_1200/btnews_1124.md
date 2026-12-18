@@ -5,6 +5,10 @@ description: "1 印度服务业足够卷，711便利店退出
 tags: []
 date: 1793366023
 bvid: BV1vZxi68E2p
+ytid: jCcKJ4Td1Cs
+index: "1124"
+text_source: asr
+proofread: true
 ---
 
 大家好，2026年10月30日星期五，欢迎收看1124期《睡前消息》，请静静介绍话题。
