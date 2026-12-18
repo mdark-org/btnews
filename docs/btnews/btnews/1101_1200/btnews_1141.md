@@ -4,6 +4,10 @@ description: "2026年底，讨论中国出口退税制度的合理性。"
 tags: []
 date: 1796728493
 bvid: BV1JkCFzdEAb
+index: "1141"
+ytid: 8g6g7bjU8RU
+text_source: asr
+proofread: true
 ---
 ### 离岸信托征税与海外资产查税
 
