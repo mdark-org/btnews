@@ -6,9 +6,10 @@ date: 1773402744
 category: btnews
 index: "1028"
 bvid: BV1xqcSzNEbL
-ytid: ""
-wx_mp: true
 wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510640&idx=1&sn=8d908c852e8052562dd2c6275d09af26&chksm=c2d7613ef5a0e828b2b587c24def87e877a07e049884ccda1d7acd96e57bf2497d35c05c6394
+ytid: Ja5ivevCgfE
+text_source: official_script
+proofread: true
 ---
 
 ![](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1028/images/01.webp)
