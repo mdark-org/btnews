@@ -4,6 +4,10 @@ description: "-"
 tags: []
 date: 1792934706
 bvid: BV1JRHV6bEsa
+ytid: 0G4oP-ELq_A
+index: "1122"
+text_source: asr
+proofread: true
 ---
 大家好，2026年10月25日星期日，欢迎收看1122期睡前消息，请静静介绍话题。
 
