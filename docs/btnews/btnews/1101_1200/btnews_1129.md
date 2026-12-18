@@ -4,6 +4,10 @@ description: ""
 tags: []
 date: 1794315533
 bvid: BV1nWW36fEsk
+ytid: 5GJOJMQ41CQ
+index: "1129"
+text_source: asr
+proofread: true
 ---
 大家好，2026年11月10日星期二，欢迎收看1129期《睡前消息》，请静静介绍话题。
 
