@@ -1,19 +1,17 @@
 ---
-title: 【睡前消息1015】国家房改课题组长：注意法拍房
-description: 2025年法拍房数据分析。
-tags: []
-date: 1770373692
-category: btnews
+title: 睡前消息1015期文稿：国家房改课题组长：注意法拍房
+date: 2026-02-07T22:06:22+08:00
 index: "1015"
+description: 2025年法拍房数据分析。
+tag: []
 bvid: BV1t2F6zVE5Y
-ytid: ""
-wx_mp: true
 wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510474&idx=1&sn=fee37e766d3d3b6967a1ef8bb727bdae&chksm=c2d76284f5a0eb924a5bc27c8c90aecccefc44eec3eb0d68fccfe0de7b217b0f63b99240a672
+text_source: wechat
 ---
 
 点击下图观看视频
 
-![](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1015/images/01.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1015/images/01.webp)
 
 Mini program embed: open the source article.
 
@@ -29,7 +27,7 @@ Mini program embed: open the source article.
 
 对于当代网民来说，孟晓苏最著名的言论，在2023年。当时疫情刚刚结束，孟晓苏表示，中国居民2022年新增了15万亿存款，但是房子交易额下降了5万亿。只要中国人愿意拿出三分之一存款买房子，中国经济就能顺利恢复。
 
-![](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1015/images/02.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1015/images/02.webp)
 
 我不评价当时孟晓苏观点的对错，但是孟晓苏发言的时间，中国房价还没有形成全面下跌的趋势。孟晓苏第一时间表态要挽救房地产，说明他确实属于内行，知道一些真实情况。这一次孟晓苏出来讲话，说法拍房会冲击房地产市场，无论你支持涨价还是支持降价，都应该认真听。
 
@@ -59,17 +57,17 @@ Mini program embed: open the source article.
 
 从瑞联资产的报告来看，孟晓苏的担心有可能成为现实。2019年的法拍房，成交价对比市场价格，基本是打9折。到了去年，全国法拍房平均要打7.5折才能卖出去，已经是过去七年最低。
 
-![](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1015/images/03.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1015/images/03.webp)
 
 细化到每个季度，下降幅度就更加直观一些。2024年最后一个季度，法拍房的折扣还是8.1折，到了去年第二个季度，已经跌到了7.6折。2025年最后一个季度，法拍房价格差不多7.4折。
 
-![](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1015/images/04.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1015/images/04.webp)
 
 银行当然不愿意接受新的价格体系，但自己也没办法主导市场。还是用报告说法，在去年的第一次拍卖环节，银行普遍只愿意给出8.6折，对比2019年下降不算多。市场显然不接受银行的出价，最后只有11%的房子，在高位卖出去。到了第二次拍卖，银行急着清空房屋资产，开始打6.9折。消费者这个时候才愿意进场，成交率提高到将近18%。还有大量消费者，选择等到最后变卖阶段抄底。体现到数据，就是大多数消费者集中在变卖阶段才拿房，变卖参拍人数增长了143%。
 
-![](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1015/images/05.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1015/images/05.webp)
 
-![](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1015/images/06.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1015/images/06.webp)
 
 更严重的问题，是法拍房客户越来越多，不仅会打击现有小区的房价，还会影响新房销售，彻底毁掉现有房地产公司的自救能力。去年全国有将近82万人参与竞拍，同比增长50%。但是每次拍卖的平均参与人次，只多了0.79人。看货的人多，买的人少，成交价还在继续打折扣。按照绝大多数人的心理预期，房价还有下降空间。
 
@@ -91,7 +89,7 @@ Mini program embed: open the source article.
 
 虽然所有法拍房都有明显的折扣，但不同的房地产，变现能力不一样。去年成交的住宅，虽然平均打了7.6折，但是成交率维持在21%，算是最容易卖出去的资产。这个数据说明，中国人不是不愿意买房住，只是认为现在的房价太高。同时，建设用地成交价只打了8折，说明还是有开发商愿意买地，相信自己有办法把钱赚回来。只是这些新建住房，可能会提高建设标准，间接降低现有二手房的使用价值。
 
-![](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1015/images/07.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1015/images/07.webp)
 
 情况更差的，是商业地产，成交率不到10%，折扣也打得最狠。当年地产开发商推销商业地产，口号是“一铺养三代”。这么算下来，绝大多数门面连半代人都没养到，已经被电商冲击得活不下去了。
 
@@ -101,21 +99,21 @@ Mini program embed: open the source article.
 
 至于说北京，周边没有任何城市可以跟自己竞争，房价折扣反而最狠，需要七三折成交。这说明一座城市如果太依赖第三产业，在经济停滞期就很难保就业，当然也保不住房价。
 
-![](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1015/images/08.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1015/images/08.webp)
 
 在二线城市，成交率也有明显的差异。成交率最低的几座城市，西安、银川、兰州、呼和浩特和西宁，都集中在西北。除了西安，其它西北省会的成交率，只有个位数，说明七八折还不是房价的终点。
 
 在西北难兄难弟头顶上，郑州和贵阳分别排名第27、28，这也是意料之中。上一波要追赶房地产高潮，现在就要露内裤。另外，合肥最近几年努力融入长三角，引进了不少产业，但在七五折房价的水平上，成交率14%，在35个二线城市中排名29，这倒是有点意外。可能安徽人确实不拿合肥当省会，宁愿去南京或者上海买房。
 
-![](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1015/images/09.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1015/images/09.webp)
 
 到了三线城市，分化就更加明显，温州成交率50%，和深圳差不多，另外还有5座城市的成交率保持个位数——大理、安庆、包头、牡丹江和常德。这5座城市虽然不在同一个省份，但也有相同点，就是产业严重单一，没多少民营企业。比如说包头，基本靠包钢集团和稀土资源养活。安庆虽然最近几年想要发展汽车产业链，经济还是依赖中石化安庆分公司。至于说常德，每位抽芙蓉王的烟民，都在为常德贡献税收。随着新产业进一步向都市圈集中，单一产业城市既留不住钱，也留不住人。
 
 再看商业地产。上海和广州的成交率超过20%，作为老牌大城市，当地人显然还保留了线下消费习惯。同样是老牌大城市，北京的成交率在一线城市垫底，不如上海、广州。至于说深圳的成交率只有15%出头，可能因为人口结构年轻，习惯网购。在二线城市，商业地产的成交情况跟住宅差不多，还是西北城市垫底，合肥被长三角虹吸，只比西北情况好一点点。
 
-![](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1015/images/10.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1015/images/10.webp)
 
-![](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1015/images/11.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1015/images/11.webp)
 
 在三线城市，比惨就毫无意义了，超过一半城市的商业地产成交率不到10%，商铺完全是死资产。只有三座城市，成交率超过20%，分别是锦州、金华和无锡。锦州能够压过两座长三角城市，把成交率提到31%，可能是因为地理位置。在整个东北人口都向南撤退的背景下，锦州链接东北和华北，同时靠近渤海，还能保留足够的批发商业。
 
