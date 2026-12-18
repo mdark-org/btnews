@@ -9,14 +9,6 @@ wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510481&idx
 text_source: wechat
 ---
 
-点击下图观看视频
-
-![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1016/images/01.webp)
-
-Mini program embed: open the source article.
-
-
-
 大家好，2026年2月8日星期日，欢迎收看1016期睡前消息。
 
 经常有观众在各个平台问我，类似于睡前消息，还有哪些中国媒体也关注中国问题。我的推荐名单前两名几乎是固定的，一个是新华社的《半月谈》，另外一个是中国通讯社办的《中国新闻周刊》。顺便说一下，新华社和中国新闻社，也是中国大陆地区仅有的两家通讯社。

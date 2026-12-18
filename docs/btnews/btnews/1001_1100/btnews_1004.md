@@ -8,14 +8,6 @@ wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510306&idx
 text_source: wechat
 ---
 
-点击下图观看视频
-
-![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1004/images/01.webp)
-
-Mini program embed: open the source article.
-
-
-
 大家好，2026年1月11日星期日，欢迎收看1004期睡前消息。请静静介绍话题：
 
 去年10月19日，967期节目说到委内瑞拉问题，我们回顾一下你当时的评论的：
@@ -188,5 +180,5 @@ Mini program embed: open the source article.
 
 感谢各位收看，1004期节目到此结束，我们周二再见！
 
- 
+
 

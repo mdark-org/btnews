@@ -9,14 +9,6 @@ wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510450&idx
 text_source: wechat
 ---
 
-点击下图观看视频
-
-![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1013/images/01.webp)
-
-Mini program embed: open the source article.
-
-
-
 大家好，2026年2月1日星期日，欢迎收看1013期睡前消息。请静静介绍话题。
 
 去年年底土耳其宣布，从2026年开始，对中国公民实行入境免签政策。

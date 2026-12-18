@@ -9,14 +9,6 @@ wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510496&idx
 text_source: wechat
 ---
 
-点击下图观看视频
-
-![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1017/images/01.webp)
-
-Mini program embed: open the source article.
-
-
-
 大家好，2026年2月10日星期二，欢迎收看1017期睡前消息。
 
 柳州鱼峰区东悦佳苑小区有14栋楼，最高24层，最低18层。从2025年11月开始，5部电梯停运，到12月21日46部全部停运。导致全体居民只能爬楼出行。柳州是我们的老朋友了，这和我们之前关注的柳州问题有关系吗？

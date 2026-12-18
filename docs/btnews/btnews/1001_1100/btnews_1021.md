@@ -9,14 +9,6 @@ wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510562&idx
 text_source: wechat
 ---
 
-点击下图观看视频
-
-![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1021/images/01.webp)
-
-Mini program embed: open the source article.
-
-
-
 大家好，2026年2月23日星期二，欢迎收看1021期睡前消息。请静静介绍话题。
 
 2026年1月13日，英国《卫报》发表了一篇重磅调查报道，介绍2025年11月，《自然·医学》（Nature Medicine）期刊的内容。

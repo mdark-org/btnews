@@ -9,14 +9,6 @@ wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510459&idx
 text_source: wechat
 ---
 
-点击下图观看视频
-
-![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1014/images/01.webp)
-
-Mini program embed: open the source article.
-
-
-
 大家好，2026年2月3日星期二，欢迎收看1014期睡前消息。请静静介绍话题。
 
 1月16日，越南第一个本土半导体芯片制造厂开始动工建设。督工，你怎么评价越南的半导体项目？

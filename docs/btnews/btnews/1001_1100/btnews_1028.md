@@ -55,7 +55,7 @@ text_source: wechat
 
 如果注射液问题能单独解决，这次清理僵尸药，并不会明显提升其他中成药的安全性，因为大多数中成药最大的问题，并不是有毒，而是无效，至少不能证明自己有效，所以我一直建议医保要严厉审查中成药——全国人民的救命钱，不能浪费在安慰剂上。这次清理僵尸药，禁止说副作用“尚不明确”当然是好事，但政策并没有同步验证药效，所以对普通人影响不大，甚至有负面影响。
 
-。![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1028/images/03.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1028/images/03.webp)
 
 请静静帮我读一下《中药注册管理专门规定》：
 
@@ -143,7 +143,9 @@ text_source: wechat
 
 所以从2020年开始，王文银一边在新疆、贵州投资铜箔产业线，一边在新乡投资锂电池产业园，方向还是对的。
 
-![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1028/images/04.webp)![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1028/images/05.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1028/images/04.webp)
+
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1028/images/05.webp)
 
 对正威来说，新乡有成熟产业链，建电池厂有一定合理性。早在1950年，新乡就成立了河南第一家电池厂，新乡电池厂，向全国销售“中华”牌干电池。上世纪80年代，新乡电池厂每年卖3亿只干电池。1956年，国家又在新乡成立了755厂，是全国第一个蓄电池生产基地。两家老牌国营工厂，给新乡吸引了电池产业链。到现在，新乡已经有超过50家大型电池企业。
 

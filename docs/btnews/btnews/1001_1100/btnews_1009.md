@@ -9,16 +9,6 @@ wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510355&idx
 text_source: wechat
 ---
 
-点击下图观看视频
-
-![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1009/images/01.webp)
-
-Mini program embed: open the source article.
-
-
-
-
-
 大家好，2026年1月23日星期五，欢迎收看1009期睡前消息。今天继续回顾2025，主题是国际方面的变化。
 
 2025年，中国人最关心的，肯定是中美贸易对抗。

@@ -8,14 +8,6 @@ wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510256&idx
 text_source: wechat
 ---
 
-点击下图观看视频
-
-![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1001/images/01.webp)
-
-Mini program embed: open the source article.
-
-
-
 大家好，2026年1月4日星期日，欢迎收看1001期睡前消息。请静静介绍话题：
 
 2025年底，网上有大量短视频UP主抱怨“电商难做”，表示中国征收“电商税”，让很多经营者亏钱。还有人提出，2025年的“双11”、“双12”购物节活动冷清，也是受到“电商税”影响。
@@ -220,4 +212,4 @@ Mini program embed: open the source article.
 
 感谢各位收看，1001期节目到此结束，我们周2再见！
 
-#
+

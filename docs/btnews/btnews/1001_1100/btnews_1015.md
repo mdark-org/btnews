@@ -9,14 +9,6 @@ wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510474&idx
 text_source: wechat
 ---
 
-点击下图观看视频
-
-![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1015/images/01.webp)
-
-Mini program embed: open the source article.
-
-
-
 大家好，2026年2月6日星期五，欢迎收看1015期睡前消息。请静静介绍话题。
 
 1月15日，原国家房改课题组长孟晓苏接受专访表示，目前中国的法拍房总量虽然不大，但是严重冲击了整个市场价格体系和金融稳定，容易引发房地产市场恐慌。因此，孟晓苏建议中国停止法拍房。

@@ -9,14 +9,6 @@ wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510552&idx
 text_source: wechat
 ---
 
-点击下图观看视频
-
-![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1020/images/01.webp)
-
-Mini program embed: open the source article.
-
-
-
 大家好，2026年2月20日星期五，欢迎收看1020期睡前消息。请静静介绍话题。
 
 1月底，台湾省统计部门发布报告，表示台湾省经济增长率达到8.63%，是过去15年最高。同时台湾省人均GDP达到3.95万美元，超过日本和韩国。

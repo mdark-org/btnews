@@ -8,19 +8,11 @@ wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510221&idx
 text_source: wechat
 ---
 
-点击下图观看视频
-
-![](https://s3.mdark.org/docs/btnews/btnews/0901_1000/btnews_1000/images/01.webp)
-
-Mini program embed: open the source article.
-
-
-
 大家好，2026年1月1日星期四，欢迎收看1000期睡前消息特别节目。睡前消息用了七年时间，终于做到了四位数期号，感谢各位观众的一路陪伴。请静静介绍今天的话题。 
 
 # 一 批判太多？
 
-#
+
 
 很多观众都提过类似的问题，一个和平时期的社会，肯定是有正面消息，也有负面消息。但是，睡前消息大多数内容的主题，都是分析某个方面的负面内容，批判多于赞扬。我们为什么会有这样的内容配置？
 
@@ -38,7 +30,7 @@ Mini program embed: open the source article.
 
 ## 1、批和赞不平衡
 
-##
+
 
 首先，大多数人不参与媒体工作，对具体的逻辑问题考虑不足，认为在媒体工作的坐标轴上，批判和赞美是对称的两个概念，媒体要保持客观、中立，就必须在对称概念之间取平衡。
 
@@ -60,7 +52,7 @@ Mini program embed: open the source article.
 
 ## 2、批判绕不开背景
 
-##
+
 
 当然，就算批判比赞美更真实，也要考虑信息的全面性，不能说做一个资讯节目，无视整个社会的进步和发展。这就要说到批判内容偏多的第二个理由——批判要严肃，必须同时介绍信息背景。
 
@@ -92,7 +84,7 @@ Mini program embed: open the source article.
 
 ![图片包含 日历&#xA;&#xA;AI 生成的内容可能不正确。](https://s3.mdark.org/docs/btnews/btnews/0901_1000/btnews_1000/images/04.webp)
 
-##
+
 
 ## 4、总结
 
@@ -110,11 +102,11 @@ Mini program embed: open the source article.
 
 # 二 国内 国外
 
-#
+
 
 ## 1、主席遗嘱
 
-##
+
 
 目前国内媒体制作的深度内容，如果涉及时事新闻，一半以上都是国际话题。如果再扣除港澳台话题，国内内容可能只有1/3左右。
 
@@ -138,7 +130,7 @@ Mini program embed: open the source article.
 
 ## 2外国正面案例？
 
-##
+
 
 我们的节目在分析国内矛盾的时候，经常介绍其他国家的经验，比如美国和欧洲。这是否说明，你认为美欧社会比我们更先进？
 
@@ -166,11 +158,11 @@ Mini program embed: open the source article.
 
 # 三 定位
 
-#
+
 
 ## 1、报丧鸟
 
-##
+
 
 有观众提问，说睡前消息节目的老朋友，都很难平安活到老。经常是我们报道一段时间之后，人进去了，企业消失了。反而是我们的节目还在继续做。
 
@@ -214,7 +206,7 @@ Mini program embed: open the source article.
 
 ## 2、理性和情绪
 
-##
+
 
 猫头鹰不是一种很喜庆的鸟。很多观众批评，说睡前消息节目只关心理性和逻辑，不关注观众的情绪，甚至还把情绪化的判断说成民粹主义的基础。督工你觉得应该改进节目的表达方式吗？
 
@@ -230,7 +222,7 @@ Mini program embed: open the source article.
 
 ## 3、未来怎么办
 
-##
+
 
 上面几组问答综合起来，就是说，我们的节目在1000期以后，还会继续关注国内问题，还会优先表达理性分析，还会继续引用其他国家的正面案例，当然也会继续关注国内的社会矛盾。
 
@@ -276,11 +268,11 @@ Mini program embed: open the source article.
 
 # 四 瞻前顾后
 
-#
+
 
 ## 1、年度总结
 
-##
+
 
 1000期正好赶上了2026年元旦。你会带着哪条新闻线索到2026年？。
 
@@ -316,7 +308,7 @@ Mini program embed: open the source article.
 
 ## 2、年度计划
 
-##
+
 
 2026年，睡前消息会有什么新变化吗？
 
@@ -352,7 +344,7 @@ Mini program embed: open the source article.
 
 ## 3、下一站，10000期
 
-##
+
 
 1000期之后是一万期，督工你打算怎么策划这9000期内容？
 
@@ -392,4 +384,4 @@ Mini program embed: open the source article.
 
 感谢各位收看，第1000期节目到此结束，我们1001期再见！
 
-#
+

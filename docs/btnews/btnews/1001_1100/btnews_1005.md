@@ -9,14 +9,6 @@ wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510323&idx
 text_source: wechat
 ---
 
-点击下图观看视频
-
-![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1005/images/01.webp)
-
-Mini program embed: open the source article.
-
-
-
 大家好，2026年1月13日星期2，欢迎收看1005期睡前消息。请静静介绍话题：
 
 2026年刚刚开始，影视圈老牌巨头华谊兄弟就贡献了新闻。老板王忠军手里的5.5%股份，被执行司法拍卖。现在王忠军、王忠磊兄弟手里所有股份，只剩下8.26%。

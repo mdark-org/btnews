@@ -8,14 +8,6 @@ wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510294&idx
 text_source: wechat
 ---
 
-点击下图观看视频
-
-![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1003/images/01.webp)
-
-Mini program embed: open the source article.
-
-
-
 大家好，2026年1月9日星期五，欢迎收看1003期睡前消息。请静静介绍话题：
 
 
