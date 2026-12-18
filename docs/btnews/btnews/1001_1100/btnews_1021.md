@@ -1,19 +1,17 @@
 ---
-title: 【睡前消息1021】微塑料太多，还是你太胖？
-description: 微塑料危害的研究偏差
-tags: []
-date: 1771925431
-category: btnews
+title: 睡前消息1021期文稿：微塑料太多，还是你太胖？
+date: 2026-02-25T18:33:20+08:00
 index: "1021"
+description: 微塑料危害的研究偏差
+tag: []
 bvid: BV13ffyBZEXL
-ytid: ""
-wx_mp: true
 wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510562&idx=1&sn=f7072b188ce5e984de3fc9b607c8df20&chksm=c2d7616cf5a0e87a3e76f26f19339a753e1c0f5d216b9f7565d8633c2ed30967ffb7427d5dd3
+text_source: wechat
 ---
 
 点击下图观看视频
 
-![](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1021/images/01.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1021/images/01.webp)
 
 Mini program embed: open the source article.
 
@@ -27,7 +25,7 @@ Mini program embed: open the source article.
 
 最近几年，微塑料是一个热门的健康话题，现在到底有没有证明危害？
 
-![](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1021/images/02.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1021/images/02.webp)
 
 不好说，但至少不应该在没确认问题的时候，就制造恐慌。
 
@@ -45,7 +43,7 @@ Mini program embed: open the source article.
 
 目前可以被探测到的最小尺寸的微塑料直径在10-50纳米，探测方法就是前面提到的热解气相色谱质谱（Py-GC/MS）。
 
-![](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1021/images/03.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1021/images/03.webp)
 
 听名字就知道，热解气相色谱质谱法包括三个步骤：1热解——热分解样品，2气相色谱——分离挥发性化合物，3质谱——测定这些化合物的成分和含量。聚合物在缺氧条件下快速加热，会产生独特的小挥发性分子“指纹”，所以质谱可以判断化合物。
 
@@ -67,11 +65,11 @@ Mini program embed: open the source article.
 
 举个例子，2024年5月，发表于《毒理学》（Toxicological Sciences）的论文：《犬和人睾丸中微塑料的存在，及其与精子数量、睾丸和附睾重量的潜在关联》。论文作者发现，聚氯乙烯（PVC）和聚对苯二甲酸乙二醇酯（PET）等特定聚合物的数量，与睾丸标准化重量呈负相关。微塑料可能会影响男性生育能力。
 
-![图形用户界面, 文本, 应用程序, 电子邮件&#xA;&#xA;AI 生成的内容可能不正确。](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1021/images/04.webp)
+![图形用户界面, 文本, 应用程序, 电子邮件&#xA;&#xA;AI 生成的内容可能不正确。](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1021/images/04.webp)
 
 2024年6月19日，《自然》期刊登载论文，认为性功能障碍者的性器官往往包含微塑料。
 
-![图片包含 文本&#xA;&#xA;AI 生成的内容可能不正确。](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1021/images/05.webp)
+![图片包含 文本&#xA;&#xA;AI 生成的内容可能不正确。](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1021/images/05.webp)
 
 这些研究，都影响了大众媒体的判断，制造了恐慌情绪。但在马特里奇批判研究手段之后，科学界意识到，男性睾丸也是一个脂肪含量很高的器官，所以，测定微塑料的数据，可能从一开始就错了。
 
@@ -79,7 +77,7 @@ Mini program embed: open the source article.
 
 抛开小型动物，塑料对于中大型海洋动物的影响有明确的证据。海龟会直接误食微塑料，它们常把塑料袋或者碎片当成水母，或捕食已摄入微塑料的猎物。这导致肠道阻塞、消化道穿孔和营养不良，很多海龟吃掉大量塑料后觉得饱，不吃真正的食物，最终饿死。2019年，一只手掌大小的死亡海龟幼体胃里发现104块塑料碎片。
 
-![图片包含 狗, 游戏机, 装满, 熊&#xA;&#xA;AI 生成的内容可能不正确。](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1021/images/06.webp)
+![图片包含 狗, 游戏机, 装满, 熊&#xA;&#xA;AI 生成的内容可能不正确。](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1021/images/06.webp)
 
 但是这些塑料碎片的尺寸太大了，通常是毫米到微米尺度的，人类正常来说不会吃，吃了也会正常排出。大多数论文关心的问题，还是纳米尺寸的微塑料，可能会被人类消化系统吸收，进入血液，然后进入各个器官，甚至穿透血脑屏障进入大脑。
 
