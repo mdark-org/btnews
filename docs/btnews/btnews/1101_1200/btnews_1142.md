@@ -4,6 +4,10 @@ description: "中国正在推行的长护险制度分析。"
 tags: []
 date: 1796990964
 bvid: BV16UC4ziEPA
+index: "1142"
+ytid: 68_PnX8VLo4
+text_source: asr
+proofread: true
 ---
 大家好，2026年12月11日星期五，欢迎收看不朽真龙冠名赞助播出的《不朽凡人》第二期，同时也是睡前消息的1142期。
 
