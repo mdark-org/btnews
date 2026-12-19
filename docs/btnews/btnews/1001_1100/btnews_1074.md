@@ -4,6 +4,9 @@ description: "2026年上访新规分析。"
 tags: []
 date: 1783251777
 bvid: BV1fGTC6zELs
+index: "1074"
+text_source: asr
+proofread: true
 ---
 大家好，2026年7月5日星期日，欢迎收看第1074期睡前消息。
 

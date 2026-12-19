@@ -1,23 +1,15 @@
 ---
-title: 【睡前消息1016】半月谈 中国新闻周刊 要看实体版
-description: 近期半月谈 中国新闻周刊精彩内容分享
-tags: []
-date: 1770543634
-category: btnews
+title: "【睡前消息1016】半月谈 中国新闻周刊 要看实体版"
+date: 2026-02-10T18:22:58+08:00
 index: "1016"
+description: 近期半月谈 中国新闻周刊精彩内容分享
+tag: []
 bvid: BV14scFzFEjU
-ytid: ""
-wx_mp: true
+ytid: "UdKPdWabD6s"
 wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510481&idx=1&sn=06e38e582746b76f947a2eb4df0c73ef&chksm=c2d7629ff5a0eb895db12e5e41b2dacf9b13e240e4580b3862faba84e02b7a2b3d82c1c17692
+text_source: wechat
+proofread: true
 ---
-
-点击下图观看视频
-
-![](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1016/images/01.webp)
-
-Mini program embed: open the source article.
-
-
 
 大家好，2026年2月8日星期日，欢迎收看1016期睡前消息。
 
@@ -93,7 +85,7 @@ A县融媒体中心2018年12月挂牌成立，是公益一类事业单位，核�
 
 作为国家通讯社自己的刊物，半月谈经常有资格创造一些新定义。比如说，2025年第23期，有一篇没上网的文章《公办教育 公立医院 公共交通 新“三公”问题困扰基层》，请静静帮我读一下第一段：
 
-![](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1016/images/02.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1016/images/02.webp)
 
 近年来,由于引入了统筹、专户、调度、约谈等强有力措施,在“三保”保障项目中涉及个人的部分得到了较好保障。某些强刚性项目.如临时支出、整改支出等,地方上也要不折不扣地执行,余下的保障项目只能是量力而行、尽力而为,由此衍生出新“三公”现象,即部分地方滞发公办学校教师工资、低标准甚至停发津补贴绩效,基层公立医院运营困难，中小城市频现公共交通停运等。相较于传统意义上的公车购置运维、公待、公款出国(境)等经费滥用的老“三公”问题,新“三公”问题更多影响着基层公共产品和服务的有效供给。
 
@@ -135,6 +127,6 @@ A县融媒体中心2018年12月挂牌成立，是公益一类事业单位，核�
 
 这里继续替中央媒体做一点广告。中国新闻周刊的文章，很多也要看实体版。比如说。在它自己的网站上，还能看到文章标题《投资数亿，开通不足3年，停运了》，但是链接怎么也点不开。只有拿到实体版刊物，或者看到其他人及时保存的截图，你才知道，这说的是西安西咸新区的“智轨示范1号线”，是全国有轨电车项目批量破产趋势的一部分。这也许是纸质媒体在当前最重要的价值。
 
-![](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1016/images/03.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1016/images/03.webp)
 
 感谢各位收看，1016期节目到此结束，我们周二再见。
