@@ -1,6 +1,6 @@
 ---
 title: "【睡前消息1003】以色列出兵、阿联酋出钱，伺候索马里兰"
-date: 2026-01-10
+date: 2026-01-09
 index: "1003"
 tag: []
 bvid: BV1a2rKB6ERd
@@ -16,13 +16,19 @@ proofread: true
 
 2025年12月26日，以色列正式承认索马里兰为“独立主权国家”，签署协议“建立外交关系”。索马里兰这块土地，终于迎来了第一个外国大使馆。
 
+[PM Netanyahu announced the official recognition of the Republic of Somaliland as an independent and sovereign state](https://www.gov.il/en/pages/event-somaliland261225)
+
 
 
 索马里政府强调，索马里兰是索马里领土不可分割的一部分，以色列的行为严重破坏地区和平稳定。
 
+[Press Statement](https://web.mfa.gov.so/press-statement/)
+
 
 
 非洲国家以及阿拉伯国家也一起发声，谴责以色列支持索马里兰独立。督工，以色列为什么要做第一个承认索马里兰的国家？
+
+[The Chairperson of the African Union Commission rejects any recognition of Somaliland and reaffirms the African Union’s unwavering commitment to the unity and sovereignty of Somalia](https://au.int/en/pressreleases/20251226/auc-chairperson-rejects-any-recognition-somaliland)
 
 
 
@@ -96,6 +102,8 @@ proofread: true
 
 当然了，美苏同意把意属索马里交给意大利，也不是奖励。联合国决议同时要求，意大利只有10年托管权，必须在期限内给殖民地建设自治政府，一旦托管期结束，意属索马里就必须独立。
 
+[Trusteeship Agreement for the Territory of Somaliland under Italian Administration](https://cdn.un.org/unyearbook/yun/pdf/1950/1950_815.pdf#page=1)
+
 
 
 细心的观众可能发现了问题，联合国安排意属索马里独立，但是对北边的英属索马里也就是索马里兰，没有任何安排。前面提到过，英国当年想要建设大索马里，是为了控制印度航线。但是二战结束没多久印度独立，英属索马里基本失去了战略价值，反而开始消耗英国本土资源。从1945年开始，索马里兰多次爆发独立运动，英国选择及时割肉，同意英属索马里独立。所以到了1960年，英属索马里也就是索马里兰，选择跟意属索马里合并，成立索马里共和国。
@@ -146,6 +154,10 @@ proofread: true
 
 李副总理在宴会上讲话，强调中国坚决支持索马里人民维护民族尊严和国家主权，深信非洲人民一定能够挫败超级大国的阴谋。
 
+[热烈欢迎西亚德总统](https://cn.govopendata.com/renminribao/1978/04/14/1/)
+
+[李先念副总理的讲话](https://cn.govopendata.com/renminribao/1978/04/15/4/)
+
 
 
 苏联对埃塞的支持力度，是整个冷战期间最大的。包括刚刚开发的伊尔76，苏联用几百架运输机搭建了空中运输通道。战争初期，平均每20分钟就有一架飞机在埃塞俄比亚首都降落，几个月时间运送了几个装甲师的武器。为了保证跨大洲的军事行动，苏联紧急发射了一颗通讯卫星。
@@ -165,6 +177,8 @@ proofread: true
 
 
 有过一些进展，但是没什么实际用处。比如说2020年，蔡英文派出了“台湾驻索马里兰共和国代表处”，但也不愿意继续升级关系。
+
+[我國宣布將與索馬利蘭共和國互設代表處](https://www.mofa.gov.tw/News_Content.aspx?n=95&s=93048&sms=73)
 
 
 
@@ -204,11 +218,15 @@ proofread: true
 
 
 
-按照索马里总统曝光的信息，以色列显然随时准备重新开战，同时还要强制迁出加沙居民，彻底消除后患。但是根据现行《[国际刑事法罗马规约](https://legal.un.org/icc/statute/99_corr/cstatute.htm)》，强迫人口离开合法居留地属于反人类罪。任何一个正常国家都不会配合以色列，给自己惹一身麻烦。
+按照索马里总统曝光的信息，以色列显然随时准备重新开战，同时还要强制迁出加沙居民，彻底消除后患。但是根据现行《国际刑事法罗马规约》，强迫人口离开合法居留地属于反人类罪。任何一个正常国家都不会配合以色列，给自己惹一身麻烦。
+
+[ROME STATUTE OF THE INTERNATIONAL CRIMINAL COURT](https://legal.un.org/icc/statute/99_corr/cstatute.htm)
 
 
 
 所谓的“亚伯拉罕”协议，可以追溯到2020年特朗普第一个任期。在这之前，整个阿拉伯世界都不愿意承认以色列，拒绝跟以色列建立正常外交关系。经过特朗普撮合，以色列表态愿意暂停吞并约旦河西岸，作为交换，阿联酋、巴林这些阿拉伯国家跟以色列建交。有说法认为，哈马斯之所以选择突然袭击以色列，就是为了防止沙特签署这份“亚伯拉罕”协议。
+
+[Signing of 'Peace Accord' between UAE and Israel and 'Peace Support Declaration' between Bahrain and Israel](https://www.mofa.gov.ae/en/MediaHub/News/2020/9/16/16-09-2020-UAE-Signing)
 
 
 
