@@ -1,21 +1,14 @@
 ---
-title: 睡前消息1016期文稿：半月谈 中国新闻周刊 要看实体版
+title: "【睡前消息1016】半月谈 中国新闻周刊 要看实体版"
 date: 2026-02-10T18:22:58+08:00
 index: "1016"
 description: 近期半月谈 中国新闻周刊精彩内容分享
 tag: []
 bvid: BV14scFzFEjU
+ytid: "UdKPdWabD6s"
 wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510481&idx=1&sn=06e38e582746b76f947a2eb4df0c73ef&chksm=c2d7629ff5a0eb895db12e5e41b2dacf9b13e240e4580b3862faba84e02b7a2b3d82c1c17692
 text_source: wechat
 ---
-
-点击下图观看视频
-
-![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1016/images/01.webp)
-
-Mini program embed: open the source article.
-
-
 
 大家好，2026年2月8日星期日，欢迎收看1016期睡前消息。
 

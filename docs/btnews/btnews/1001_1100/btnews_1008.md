@@ -1,21 +1,14 @@
 ---
-title: 睡前消息1008期文稿：2025全年盘点（上 国内部分）
+title: "【睡前消息1008】2025全年盘点（上 国内部分）"
 date: 2026-01-22T00:43:57+08:00
 index: "1008"
 description: 例行年度盘点
 tag: []
 bvid: BV14TkJBBEaD
+ytid: "9rAfNuEcSz8"
 wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510340&idx=1&sn=bf14db9bed9c73c508e6605b8c609a68&chksm=c2d7620af5a0eb1cf6658d31eafd4def45466ab695de826e4dd8ec142a71cd2e97453fe723b8
 text_source: wechat
 ---
-
-点击下图观看视频
-
-![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1008/images/01.webp)
-
-Mini program embed: open the source article.
-
-
 
 大家好，2026年1月20日星期二，欢迎收看1008期睡前消息。
 

@@ -1,10 +1,11 @@
 ---
-title: 睡前消息1028期文稿：删掉“尚不明确”，救不了中成药
+title: "【睡前消息1028】删掉“尚不明确”，救不了中成药"
 date: 2026-03-15T09:43:58+08:00
 index: "1028"
 description: 1 分析中药注册管理专门规定对市场的影响。 2 老朋友王文银的最新消息。
 tag: []
 bvid: BV1xqcSzNEbL
+ytid: "Ja5ivevCgfE"
 wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510640&idx=1&sn=8d908c852e8052562dd2c6275d09af26&chksm=c2d7613ef5a0e828b2b587c24def87e877a07e049884ccda1d7acd96e57bf2497d35c05c6394
 text_source: wechat
 ---
@@ -55,9 +56,9 @@ text_source: wechat
 
 如果注射液问题能单独解决，这次清理僵尸药，并不会明显提升其他中成药的安全性，因为大多数中成药最大的问题，并不是有毒，而是无效，至少不能证明自己有效，所以我一直建议医保要严厉审查中成药——全国人民的救命钱，不能浪费在安慰剂上。这次清理僵尸药，禁止说副作用“尚不明确”当然是好事，但政策并没有同步验证药效，所以对普通人影响不大，甚至有负面影响。
 
-。![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1028/images/03.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1028/images/03.webp)
 
-请静静帮我读一下《中药注册管理专门规定》：
+请静静帮我读一下[《中药注册管理专门规定》](https://yjj.sh.gov.cn/qtgzwj/20230213/e55480c86e464b63b72d5074487fd413.html)：
 
 第二十一条 中药创新药处方来源于古代经典名方，或者中医临床经验方，如果处方组成、临床定位、用法用量与既往临床应用基本一致，采用与临床使用药物基本一致的传统工艺，且可通过人用经验初步确定功能主治、适用人群、给药方案和临床获益等的，可不开展非临床有效性研究。
 
@@ -143,7 +144,9 @@ text_source: wechat
 
 所以从2020年开始，王文银一边在新疆、贵州投资铜箔产业线，一边在新乡投资锂电池产业园，方向还是对的。
 
-![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1028/images/04.webp)![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1028/images/05.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1028/images/04.webp)
+
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1028/images/05.webp)
 
 对正威来说，新乡有成熟产业链，建电池厂有一定合理性。早在1950年，新乡就成立了河南第一家电池厂，新乡电池厂，向全国销售“中华”牌干电池。上世纪80年代，新乡电池厂每年卖3亿只干电池。1956年，国家又在新乡成立了755厂，是全国第一个蓄电池生产基地。两家老牌国营工厂，给新乡吸引了电池产业链。到现在，新乡已经有超过50家大型电池企业。
 

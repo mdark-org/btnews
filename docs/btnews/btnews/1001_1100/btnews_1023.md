@@ -1,10 +1,11 @@
 ---
-title: 睡前消息1023期文稿：高市早苗修宪容易 日本扩军难
+title: "【睡前消息1023】高市早苗修宪容易 日本扩军难"
 date: 2026-03-02T22:17:57+08:00
 index: "1023"
 description: 1 高市早苗内阁修宪前景。 2 近期中东问题
 tag: []
 bvid: BV1sMPMz9EAo
+ytid: "QnZvYZaKaLw"
 wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510596&idx=1&sn=504c9d5e8e1c64efdbda56af0e2810fa&chksm=c2d7610af5a0e81ca4c23b9a8a4804464ebc4d00759cbb165a74818da634acea2d1d4ebf8004
 text_source: wechat
 ---
@@ -55,7 +56,7 @@ text_source: wechat
 
 第三、推动教育无偿化。宪法将明确规定从学前到高等教育都免费，推动机会平等。
 
-然后，就是最重要的一条，修改宪法第九条。请静静帮我读一下日本当前宪法：
+然后，就是最重要的一条，修改宪法第九条。请静静帮我读一下[日本当前宪法](https://www.shugiin.go.jp/internet/itdb_annai.nsf/html/statics/shiryo/dl-constitution.htm)：
 
 第九条 【放弃战争，战争力量及交战权的否认】
 
@@ -97,7 +98,7 @@ text_source: wechat
 
 很难，因为时间已经到了2026年，日本自卫队的最大限制不是法律，而是日本财政和人口压力。
 
- 
+
 
 回头看安倍晋三时代。虽然被称为右翼精神领袖，但是安倍晋三在军备问题上非常谨慎。
 
@@ -151,7 +152,7 @@ text_source: wechat
 
 阿塞拜疆的民族和伊朗相似，但是最近几十年的背后支持者是伊朗西北邻国土耳其。而土耳其一向和伊朗有竞争关系，最近虽然有所缓和，但也不可能在关键问题上支持伊朗。2025年，在库尔德问题上，美国默许了土耳其的扩张，换到什么承诺不清楚，反正土耳其听说伊朗国内动荡，第一反应是加强边界上的高墙防线，挡住难民。
 
- 
+
 
 ![地图&#xA;&#xA;AI 生成的内容可能不正确。](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1023/images/13.webp)
 
@@ -181,4 +182,4 @@ text_source: wechat
 
 感谢大家收看，1023期节目到此结束，我们周二再见！
 
- 
+

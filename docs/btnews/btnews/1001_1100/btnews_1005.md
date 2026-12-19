@@ -1,21 +1,14 @@
 ---
-title: 睡前消息1005期文稿：华谊兄弟，走投无路
+title: "【睡前消息1005】华谊兄弟，走投无路"
 date: 2026-01-15T20:13:13+08:00
 index: "1005"
 description: 华谊兄弟连续质押股份，公司几乎要归别人了。
 tag: []
 bvid: BV1i3r5BiEpR
+ytid: "i4FUL48UmUw"
 wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510323&idx=1&sn=cb4d4370f8281480e676375b6e4b5ca6&chksm=c2d7627df5a0eb6baf84aa19b79ca0e4b709bcdc618a83c83d1a1bb953bde7f561fe87a7a5fa
 text_source: wechat
 ---
-
-点击下图观看视频
-
-![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1005/images/01.webp)
-
-Mini program embed: open the source article.
-
-
 
 大家好，2026年1月13日星期2，欢迎收看1005期睡前消息。请静静介绍话题：
 
@@ -125,7 +118,7 @@ Mini program embed: open the source article.
 
 腾讯视频和优酷背后，都有中国顶级互联网巨头输血，所以亏得起。华谊没有金主输血，如果全靠自己，最多也就做到爱奇艺的水平。爱奇艺现在情况怎么样，我给大家念一段数据：
 
-2025年第三季度财报显示，爱奇艺总收入66.8亿元，同比下降8%，净亏损近2.5亿元，去年同期录得净利润近2.3亿元，由盈转亏。会员服务、在线广告服务、内容发行收入同比均出现下滑。
+[2025年第三季度财报](https://ir.iqiyi.com/news-releases/news-release-details/iqiyi-announces-third-quarter-2025-financial-results)显示，爱奇艺总收入66.8亿元，同比下降8%，净亏损近2.5亿元，去年同期录得净利润近2.3亿元，由盈转亏。会员服务、在线广告服务、内容发行收入同比均出现下滑。
 
 爱奇艺能够坚持到今天，背后也有百度的功劳。百度虽然衰落，但也不是华谊兄弟可以碰瓷的资本。更加值得参考的例子是PPTV。2013年，苏宁花了35亿人民币买下PPTV，随后三年亏了30亿，最后5亿卖了出去。
 

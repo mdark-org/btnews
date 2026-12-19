@@ -1,27 +1,18 @@
 ---
-title: 睡前消息1017期文稿：18层楼锁电梯 柳州逼社区自治
+title: "【睡前消息1017】18层楼锁电梯 柳州逼社区自治"
 date: 2026-02-11T09:17:16+08:00
 index: "1017"
 description: 柳东新区回迁小区电梯停运事件。
 tag: []
 bvid: BV14AFSzeEYY
+ytid: "u_XsxTbe89A"
 wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510496&idx=1&sn=d6675e4b2a116ce4d275b1cb70f00d0c&chksm=c2d762aef5a0ebb8306f795d51c8f71c642e6a5096415c2b05598be760f870961c97fd3bc43d
 text_source: wechat
 ---
 
-点击下图观看视频
-
-![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1017/images/01.webp)
-
-Mini program embed: open the source article.
-
-
-
 大家好，2026年2月10日星期二，欢迎收看1017期睡前消息。
 
 柳州鱼峰区东悦佳苑小区有14栋楼，最高24层，最低18层。从2025年11月开始，5部电梯停运，到12月21日46部全部停运。导致全体居民只能爬楼出行。柳州是我们的老朋友了，这和我们之前关注的柳州问题有关系吗？
-
-**\\&#xA;******
 
 有关系，但不能一步就跳到宏观视角，还是要从具体原因说起。
 

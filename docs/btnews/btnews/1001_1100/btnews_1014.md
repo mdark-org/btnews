@@ -1,21 +1,14 @@
 ---
-title: 睡前消息1014期文稿：越南产业升级 指望军队芯片厂
+title: "【睡前消息1014】越南产业升级 指望军队芯片厂"
 date: 2026-02-06T21:19:08+08:00
 index: "1014"
 description: 继续分享马督工睡前消息编辑部关注的新闻
 tag: []
 bvid: BV1XVFjzmEpK
+ytid: "L2ajyaRzGEw"
 wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510459&idx=1&sn=ab3cb7a17856d221d317a130eff2eb8f&chksm=c2d762f5f5a0ebe323c7a0b7ddac56b7f56430285eae6b91d441a7fd4bb9a0aa531000f3d9a3
 text_source: wechat
 ---
-
-点击下图观看视频
-
-![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1014/images/01.webp)
-
-Mini program embed: open the source article.
-
-
 
 大家好，2026年2月3日星期二，欢迎收看1014期睡前消息。请静静介绍话题。
 

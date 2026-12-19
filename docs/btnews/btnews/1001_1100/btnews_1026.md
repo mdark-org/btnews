@@ -5,6 +5,7 @@ index: "1026"
 description: 2026年科幻征文
 tag: []
 bvid: BV1c2Ngz8Emd
+ytid: "XH6s-XMqh-c"
 wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510624&idx=1&sn=28e75d4d6b22ebc9a503b1ab0edbce13&chksm=c2d7612ef5a0e8381c328b0feb2401ad0c05fd20a0e9c5d415913c83eb806f2e08ad50a1b7bf
 text_source: wechat
 ---
@@ -19,7 +20,7 @@ text_source: wechat
 
 本期睡前消息不会太长，但是历来节目越短，事情越大。今天的主题是海豹奖科幻小说征文活动。
 
-2021年9月的325期，我们得到网络书站赞助，举办过一次科幻征文，评奖结果公布在2022年1月的381期节目。现在时间过去了四、五年，我不用打开当时的评奖记录，还能立刻想起五六篇小说的精彩情节。
+2021年9月的[325期](https://mdark.org/docs/btnews/0301_0400/btnews_0325)，我们得到网络书站赞助，举办过一次科幻征文，评奖结果公布在2022年1月的[381期](https://mdark.org/docs/btnews/0301_0400/btnews_0381)节目。现在时间过去了四、五年，我不用打开当时的评奖记录，还能立刻想起五六篇小说的精彩情节。
 
 2022年的特等奖和一等奖，都只有一个名额，奖金是税前三万元。所有奖金合计十几万，另外还要求分享一定的版权收益。
 

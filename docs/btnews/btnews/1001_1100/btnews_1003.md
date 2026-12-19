@@ -1,20 +1,13 @@
 ---
-title: 睡前消息1003期文稿：以色列出兵、阿联酋出钱，伺候索马里兰
+title: "【睡前消息1003】以色列出兵、阿联酋出钱，伺候索马里兰"
 date: 2026-01-10
 index: "1003"
 tag: []
 bvid: BV1a2rKB6ERd
+ytid: "kykwn5AsOgw"
 wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510294&idx=1&sn=8a945f085c89c1fb6922f574c4aa060d&chksm=c2d76258f5a0eb4eb1f585110b51d5ae53630d1db59c048cdb873e1e49062d13ea738422ab8d
 text_source: wechat
 ---
-
-点击下图观看视频
-
-![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1003/images/01.webp)
-
-Mini program embed: open the source article.
-
-
 
 大家好，2026年1月9日星期五，欢迎收看1003期睡前消息。请静静介绍话题：
 
@@ -210,7 +203,7 @@ Mini program embed: open the source article.
 
 
 
-按照索马里总统曝光的信息，以色列显然随时准备重新开战，同时还要强制迁出加沙居民，彻底消除后患。但是根据现行《国际刑事法罗马规约》，强迫人口离开合法居留地属于反人类罪。任何一个正常国家都不会配合以色列，给自己惹一身麻烦。
+按照索马里总统曝光的信息，以色列显然随时准备重新开战，同时还要强制迁出加沙居民，彻底消除后患。但是根据现行《[国际刑事法罗马规约](https://legal.un.org/icc/statute/99_corr/cstatute.htm)》，强迫人口离开合法居留地属于反人类罪。任何一个正常国家都不会配合以色列，给自己惹一身麻烦。
 
 
 

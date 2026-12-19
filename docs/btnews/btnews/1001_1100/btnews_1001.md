@@ -1,28 +1,19 @@
 ---
-title: 睡前消息1001期文稿：增值电商税 聚变炼金术
+title: "【睡前消息1001】增值电商税 聚变炼金术"
 date: 2026-01-04
 index: "1001"
 tag: []
 bvid: BV1xEiEBSE84
+ytid: "yhkhYBmJoyM"
 wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510256&idx=1&sn=4acece90b4e6189facba2b8d2c52be78&chksm=c2d763bef5a0eaa8de3f9e74f40a00fcb33cd018e37d3ca8a7453cc0f0504b98d8cbfcfc1570
 text_source: wechat
 ---
-
-点击下图观看视频
-
-![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1001/images/01.webp)
-
-Mini program embed: open the source article.
-
-
 
 大家好，2026年1月4日星期日，欢迎收看1001期睡前消息。请静静介绍话题：
 
 2025年底，网上有大量短视频UP主抱怨“电商难做”，表示中国征收“电商税”，让很多经营者亏钱。还有人提出，2025年的“双11”、“双12”购物节活动冷清，也是受到“电商税”影响。
 
 11月29日，官方媒体证券时报发布专题文章，表示电商税收可以重塑行业生态。督工，“电商税”对中国有什么影响？
-
-**\\&#xA;**
 
 电商税最大的作用，不是创造新业态，而是让中国商业生态回到正确的轨道。“电商税”不是什么新税种，只是国家政策调整以后，以前收不到税的电商经营者，现在也要老实交税了。
 
@@ -220,4 +211,4 @@ Mini program embed: open the source article.
 
 感谢各位收看，1001期节目到此结束，我们周2再见！
 
-#
+

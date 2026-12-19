@@ -1,23 +1,14 @@
 ---
-title: 睡前消息1009期文稿：2025全年盘点（中 国际部分）
+title: "【睡前消息1009】2025全年盘点（中 国际部分）"
 date: 2026-01-24T23:36:16+08:00
 index: "1009"
 description: 例行年度盘点
 tag: []
 bvid: BV1iWzMBjEaC
+ytid: "MPwSyuZwHe4"
 wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510355&idx=1&sn=d8edcc9452e33e6c4ea71d721768d0d9&chksm=c2d7621df5a0eb0b46eefc945f4d43220d8e7b05310c6f62eb9e67c633674c88f1bf1127de13
 text_source: wechat
 ---
-
-点击下图观看视频
-
-![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1009/images/01.webp)
-
-Mini program embed: open the source article.
-
-
-
-
 
 大家好，2026年1月23日星期五，欢迎收看1009期睡前消息。今天继续回顾2025，主题是国际方面的变化。
 
