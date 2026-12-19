@@ -23,6 +23,8 @@ proofread: true
 
 过去的一年，AI还是全球科技界最火热的主题，美国和中国继续保持了绝对领先地位。1月份，特朗普宣布，日本软银集团、美国的OpenAI和甲骨文公司共同投资5000亿美元建设AI基础设施。这个计划能落实几成不好说，但是除了中美之外，已经没有人敢设想这个数量级的科技投资了。
 
+[Announcing The Stargate Project](https://openai.com/index/announcing-the-stargate-project/)
+
 
 欧洲也想追赶中美两国进度，但是表现实在不怎么样。年初，法国花了540亿欧元推出了一款法国的AI机器人，结果性能过于差劲。有网友问这个法语机器人“牛蛋是什么”，机器人就说“牛蛋是牛下的鸡蛋”。一些基本的四则运算，这个法语机器人也会算错。只过了三天，法国这个产品就下架了。
 
@@ -55,8 +57,12 @@ proofread: true
 
 8月份，世界三大高级翻译院校之一，美国蒙特雷国际研究学院宣布，因为生源不足，计划在2027年关停。翻译工作几乎就没有未来了。
 
+[Middlebury Concluding Programs at the Institute by Summer 2027](https://www.middlebury.edu/institute/middlebury-institute-concluding-programs)
+
 
 10月份，亚马逊平台启动了公司历史上最大规模的裁员，计划要裁掉3万人，相当于公司白领员工的10%。按照亚马逊的计划，到2033年，公司75%的运营工作都要由AI完成，可以减少大约60万岗位。此外，亚马逊还雇佣了美国最多的仓储和快递员，他们当然也要受到无人车的冲击。
+
+[HP Inc. Reports Fiscal 2025 Full Year and Fourth Quarter Results](https://investor.hp.com/news-events/news/news-details/2025/HP-Inc--Reports-Fiscal-2025-Full-Year-and-Fourth-Quarter-Results/default.aspx)
 
 
 11月份，惠普宣布裁掉10%的员工，将近6000人，减少的岗位也是用AI替代。麻省理工学院随后宣布，美国现在劳动力市场大约11.7%的岗位都可以用人工智能来替代，其中HR、物流、金融和行政工作最容易受到冲击。感到焦虑的观众可以再重温一下睡前消息第999期了。
