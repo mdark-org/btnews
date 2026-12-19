@@ -4,6 +4,10 @@ description: "AI对远洋鱿鱼产业的冲击。"
 tags: []
 date: 1782476088
 bvid: BV1k97V6sEdY
+index: "1070"
+ytid: "GCZGPNxYOUo"
+text_source: asr
+proofread: true
 ---
 大家好，2026年6月26日星期五，欢迎收看第1070期睡前消息，请静静介绍话题。
 
