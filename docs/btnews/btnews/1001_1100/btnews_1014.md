@@ -1,23 +1,14 @@
 ---
-title: 【睡前消息1014】越南产业升级 指望军队芯片厂
-description: 继续分享马督工睡前消息编辑部关注的新闻
-tags: []
-date: 1770118800
-category: btnews
+title: "【睡前消息1014】越南产业升级 指望军队芯片厂"
+date: 2026-02-06T21:19:08+08:00
 index: "1014"
+description: 继续分享马督工睡前消息编辑部关注的新闻
+tag: []
 bvid: BV1XVFjzmEpK
-ytid: ""
-wx_mp: true
+ytid: "L2ajyaRzGEw"
 wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510459&idx=1&sn=ab3cb7a17856d221d317a130eff2eb8f&chksm=c2d762f5f5a0ebe323c7a0b7ddac56b7f56430285eae6b91d441a7fd4bb9a0aa531000f3d9a3
+text_source: wechat
 ---
-
-点击下图观看视频
-
-![](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1014/images/01.webp)
-
-Mini program embed: open the source article.
-
-
 
 大家好，2026年2月3日星期二，欢迎收看1014期睡前消息。请静静介绍话题。
 
@@ -33,7 +24,7 @@ Mini program embed: open the source article.
 
 同一期节目提到，日本自己的芯片制造技术，长期落后于世界先进水平。从2006年到2022年，日本都没法独立生产45纳米以下的芯片。一直到2022年，东京电子参与组建了日本芯片“国家队”拉皮达斯，开始为美国的方案做落地，才算是重新拥有了芯片生产能力。
 
-![](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1014/images/02.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1014/images/02.webp)
 
 日本自己的芯片水平一般，最多提供一些配套设备。越南投资芯片工厂，更依赖另一位老熟人，荷兰的阿斯麦尔。
 
@@ -67,7 +58,7 @@ Mini program embed: open the source article.
 
 军产提供的低成本优势，让越南军电很快压过地方国企，成为越南排名第一的电信运营商。柬埔寨、老挝这些周边国家，也被纳入越南军电势力范围。现在越南军电每年营收超过100亿美元，比越南军费还要多。
 
-![](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1014/images/03.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1014/images/03.webp)
 
 除了成本低，越南军电还有另外一个优势，融资快。刚才提到的越南军队商业银行，其中一个大股东就是越南军电。这些年军电建基站和搞研发，直接通过军队银行贷款，交的利息过一遍手，最后又变成自己的分红。
 
@@ -113,7 +104,7 @@ Mini program embed: open the source article.
 
 换句话说，老年人得带状疱疹，是老龄化之后的一个普遍现象，中国每年新增将近600万患者。至于说带状疱疹的发作症状，除了腰部大面积出现水痘，还有很大概率伴随神经痛，导致病人没法正常工作生活。甚至因为皮肤痛痒睡不着。
 
-![](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1014/images/04.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1014/images/04.webp)
 
 既然大多数人身体里边都有带状疱疹病毒，疫苗的作用就不是阻止传染，而是减少复发概率或者减轻病痛。在美国，带状疱疹疫苗市场已经比较成熟。2023年，美国50岁以上人群里边，有将近一半都接种了葛兰素史克的产品欣安立适，市场规模达到20亿美元。同样注射带状孢疹疫苗的中国人，还不到0.1%。其中包括我的父母。
 
@@ -141,7 +132,7 @@ Mini program embed: open the source article.
 
 推动这个政策的人，是特朗普政府卫生部长小肯尼迪，前美国总统约翰肯尼迪的侄子。1998年，英国医生韦克菲尔德在《柳叶刀》发表了一篇论文，表示麻疹腮腺炎疫苗导致了儿童自闭症，在整个西方世界引发疫苗恐慌。小肯尼迪在论文基础上进一步声称，所有疫苗都不安全，还专门成立了一个“儿童健康防御组织”，专门散布疫苗负面信息。
 
-![](https://s3-auto.mdark.org/dest/docs/btnews/btnews/1001_1100/btnews_1014/images/05.webp)
+![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1014/images/05.webp)
 
 按照小肯尼迪的观点，人类自身就有强大免疫能力，完全不需要疫苗帮助。小肯尼迪的说法算不上错，前提是人类要接受自然淘汰死亡率。就拿前面提到的麻疹腮腺炎来说，儿童如果不接种疫苗，就算用上全部现代医疗手段，死亡率也可以达到6%。中国儿童基本都要注射百白破疫苗，用来预防百日咳、白喉和破伤风。如果新生儿感染破伤风，死亡率会达到60%。2010年，《柳叶刀》发现韦克菲尔德存在数据造假，宣布撤回论文，证明麻疹疫苗跟儿童自闭症没什么关系。但民间对疫苗的质疑始终存在，中美两国都有人长期引用这篇已经撤回的论文。
 
