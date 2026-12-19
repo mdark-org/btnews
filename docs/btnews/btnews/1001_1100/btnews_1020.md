@@ -8,6 +8,7 @@ bvid: BV1Lkf7B9E3a
 ytid: "xUMiZ3bAlpU"
 wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510552&idx=1&sn=8217bd803cfc336458b30c4baa90261e&chksm=c2d76156f5a0e840efbfdedaf76cf84ebe223f82043cd4e7ebc54b15706e45200d9ab7d890b4
 text_source: wechat
+proofread: true
 ---
 
 大家好，2026年2月20日星期五，欢迎收看1020期睡前消息。请静静介绍话题。

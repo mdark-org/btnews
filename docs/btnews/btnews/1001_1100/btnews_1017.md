@@ -8,6 +8,7 @@ bvid: BV14AFSzeEYY
 ytid: "u_XsxTbe89A"
 wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510496&idx=1&sn=d6675e4b2a116ce4d275b1cb70f00d0c&chksm=c2d762aef5a0ebb8306f795d51c8f71c642e6a5096415c2b05598be760f870961c97fd3bc43d
 text_source: wechat
+proofread: true
 ---
 
 大家好，2026年2月10日星期二，欢迎收看1017期睡前消息。

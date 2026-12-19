@@ -8,6 +8,7 @@ bvid: BV1i3r5BiEpR
 ytid: "i4FUL48UmUw"
 wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510323&idx=1&sn=cb4d4370f8281480e676375b6e4b5ca6&chksm=c2d7627df5a0eb6baf84aa19b79ca0e4b709bcdc618a83c83d1a1bb953bde7f561fe87a7a5fa
 text_source: wechat
+proofread: true
 ---
 
 大家好，2026年1月13日星期2，欢迎收看1005期睡前消息。请静静介绍话题：

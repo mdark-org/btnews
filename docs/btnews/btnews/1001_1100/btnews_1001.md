@@ -7,6 +7,7 @@ bvid: BV1xEiEBSE84
 ytid: "yhkhYBmJoyM"
 wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510256&idx=1&sn=4acece90b4e6189facba2b8d2c52be78&chksm=c2d763bef5a0eaa8de3f9e74f40a00fcb33cd018e37d3ca8a7453cc0f0504b98d8cbfcfc1570
 text_source: wechat
+proofread: true
 ---
 
 大家好，2026年1月4日星期日，欢迎收看1001期睡前消息。请静静介绍话题：

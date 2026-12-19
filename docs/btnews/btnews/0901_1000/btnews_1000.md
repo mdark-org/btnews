@@ -7,6 +7,7 @@ bvid: BV1tWvDBkEbb
 ytid: "0dehf4hfQQg"
 wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510221&idx=1&sn=8012f8aeb1c10b74a0af45996508bb78&chksm=c2d76383f5a0ea9573b05de7c4969f0aae8d3376f4727c7af898eb65833c388e7cfda29a2093
 text_source: wechat
+proofread: true
 ---
 
 大家好，2026年1月1日星期四，欢迎收看1000期睡前消息特别节目。睡前消息用了七年时间，终于做到了四位数期号，感谢各位观众的一路陪伴。请静静介绍今天的话题。 

@@ -8,6 +8,7 @@ bvid: BV1iWzMBjEaC
 ytid: "MPwSyuZwHe4"
 wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510355&idx=1&sn=d8edcc9452e33e6c4ea71d721768d0d9&chksm=c2d7621df5a0eb0b46eefc945f4d43220d8e7b05310c6f62eb9e67c633674c88f1bf1127de13
 text_source: wechat
+proofread: true
 ---
 
 大家好，2026年1月23日星期五，欢迎收看1009期睡前消息。今天继续回顾2025，主题是国际方面的变化。
