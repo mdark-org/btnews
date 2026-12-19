@@ -3,10 +3,12 @@ title: "【睡前消息1028】删掉“尚不明确”，救不了中成药"
 date: 2026-03-15T09:43:58+08:00
 index: "1028"
 description: 1 分析中药注册管理专门规定对市场的影响。 2 老朋友王文银的最新消息。
+tag: []
 bvid: BV1xqcSzNEbL
 ytid: "Ja5ivevCgfE"
 wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510640&idx=1&sn=8d908c852e8052562dd2c6275d09af26&chksm=c2d7613ef5a0e828b2b587c24def87e877a07e049884ccda1d7acd96e57bf2497d35c05c6394
 text_source: wechat
+proofread: true
 ---
 
 ![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1028/images/01.webp)
