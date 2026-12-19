@@ -5,6 +5,8 @@ description: "1 中国消费税率和征收方式调整。
 tags: []
 date: 1797600544
 bvid: BV1MNUezmEbA
+index: "1145"
+text_source: asr
 ---
 好的内容不应该在中间植入广告被打断，感谢第一个主动放结尾的品牌。
 
