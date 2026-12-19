@@ -1,13 +1,13 @@
 ---
 title: 【睡前消息1002】河北抗冻上热榜 因为已经管不住
-description: 'BV1dBqwBREH7'
+description: 2025 年末河北农村供暖受到关注，节目讨论天然气成本、财政补贴和供暖方式。
 tags: []
-date: '2026-01-08'
-bvid: ''
+date: '2026-01-06'
+bvid: BV1dBqwBREH7
 category: btnews
 index: '1002'
-ytid: ''
-wx_mp: true
+ytid: "BHHfhRusAD8"
+text_source: wechat
 ---
 
 
