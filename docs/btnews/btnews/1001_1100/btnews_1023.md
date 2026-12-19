@@ -56,7 +56,7 @@ text_source: wechat
 
 第三、推动教育无偿化。宪法将明确规定从学前到高等教育都免费，推动机会平等。
 
-然后，就是最重要的一条，修改宪法第九条。请静静帮我读一下日本当前宪法：
+然后，就是最重要的一条，修改宪法第九条。请静静帮我读一下[日本当前宪法](https://www.shugiin.go.jp/internet/itdb_annai.nsf/html/statics/shiryo/dl-constitution.htm)：
 
 第九条 【放弃战争，战争力量及交战权的否认】
 
