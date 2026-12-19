@@ -8,6 +8,7 @@ bvid: BV1t2F6zVE5Y
 ytid: "jQDl_vVx2G0"
 wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510474&idx=1&sn=fee37e766d3d3b6967a1ef8bb727bdae&chksm=c2d76284f5a0eb924a5bc27c8c90aecccefc44eec3eb0d68fccfe0de7b217b0f63b99240a672
 text_source: wechat
+proofread: true
 ---
 
 大家好，2026年2月6日星期五，欢迎收看1015期睡前消息。请静静介绍话题。

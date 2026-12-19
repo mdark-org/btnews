@@ -7,6 +7,7 @@ tag: []
 bvid: BV1fBM86MEMa
 wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247511486&idx=1&sn=10ba00b470c88b2c74b0dd82350a381c&chksm=c2d766f0f5a0efe66d3ce7733582ac5c4f28b63282b4da9a679357c6c112f0a9f5b66423d864&scene=178&cur_album_id=3119370632720400390&search_click_id=
 text_source: wechat
+proofread: true
 ---
 
 说起非洲移民问题，大多数人首先会想到欧洲甚至中国。但更多的非洲移民在非洲内部流动，第一个因此撕裂的国家可能是南非。

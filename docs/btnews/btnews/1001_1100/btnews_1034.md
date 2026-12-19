@@ -8,6 +8,7 @@ bvid: BV1wiXNBUEKC
 ytid: "xYnh0ybZWkY"
 wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510733&idx=1&sn=bcd214226aca26ca0e678fdd44a39b67&chksm=c2d76183f5a0e89510d56d61869f6be04e2b1fb66a32ab7367a606b44b475a0ccf96c206e453
 text_source: wechat
+proofread: true
 ---
 
 ![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1034/images/01.webp)
