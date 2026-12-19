@@ -5,6 +5,7 @@ index: "1008"
 description: 例行年度盘点
 tag: []
 bvid: BV14TkJBBEaD
+ytid: "9rAfNuEcSz8"
 wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510340&idx=1&sn=bf14db9bed9c73c508e6605b8c609a68&chksm=c2d7620af5a0eb1cf6658d31eafd4def45466ab695de826e4dd8ec142a71cd2e97453fe723b8
 text_source: wechat
 ---

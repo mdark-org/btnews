@@ -5,6 +5,7 @@ index: "1024"
 description: 现场探访大理、丽江、香格里拉（迪庆）三地的轨道交通建设。
 tag: []
 bvid: BV1p9AozWEF2
+ytid: "jrP5QeD5_zE"
 wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510605&idx=1&sn=f360ae35d7fdc1c1ec949c310a093dd6&chksm=c2d76103f5a0e815dd68a527f4f37b4612aab4c05e0fff210e9b2a7d343558ec03a267360664
 text_source: wechat
 ---

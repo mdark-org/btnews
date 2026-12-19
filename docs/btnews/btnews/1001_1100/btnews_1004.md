@@ -4,13 +4,14 @@ date: 2026-01-12
 index: "1004"
 tag: []
 bvid: BV1xF6dBwEHn
+ytid: "cRyHCuGhb8w"
 wechat_url: https://mp.weixin.qq.com/s?__biz=Mzk0MTIzNTc0NQ==&mid=2247510306&idx=1&sn=260c7f38586d8f9b75c2ab4d30a9b224&chksm=c2d7626cf5a0eb7a388c21ca77403538bfec443a6b3324733c8566e8178f66d913d2bf2acf87
 text_source: wechat
 ---
 
 大家好，2026年1月11日星期日，欢迎收看1004期睡前消息。请静静介绍话题：
 
-去年10月19日，967期节目说到委内瑞拉问题，我们回顾一下你当时的评论的：
+去年10月19日，[967期](https://mdark.org/docs/btnews/0901_1000/btnews_0967)节目说到委内瑞拉问题，我们回顾一下你当时的评论的：
 
 从集结的兵力来看，还是从动机来看，特朗普政府并不打算对委内瑞拉政权发动全面进攻，最多是发动象征性的轰炸，进行政治投机。在诺贝尔和平奖发给委内瑞拉反对派之后，美国军队进攻的概率进一步降低。
 
