@@ -1,7 +1,7 @@
 ---
 title: "【睡前消息1007】我研究官场——马督工对谈聂辉华（下）"
 description: "访谈中国人民大学经济学院聂辉华教授。"
-tags: []
+tag: []
 date: 1768730400
 bvid: BV1Z6kxBuENQ
 index: "1007"
