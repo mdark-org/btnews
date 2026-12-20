@@ -34,7 +34,7 @@ text_source: asr
 
 这四个现代化，都用贫穷、弱小、混乱的传统社会做参照物，所以发展方向没有争议。
 
-![btnews_1019_1](https://storage.mdark.org/btnews/btnews/1001_1100/1019/btnews_1019_1.webp)
+![btnews_1019_1](https://s3.mdark.org/btnews/btnews/1001_1100/1019/btnews_1019_1.webp)
 
 
 
@@ -64,7 +64,7 @@ text_source: asr
 
 除了中国，其他封建国家的古代城市也有差不多的人口结构。比如说古代日本的东京江户，人口多半是幕府的八万旗本和家属，再加上住在江户的上百个地方领主和下属。德川幕府不允许武士打工，这才有江户的另外一半工商业人口。至于奥斯曼土耳其，伊斯坦布尔的主体是近卫军和贵族，甚至工商业也是从近卫军溢出的人口，每个行业都被对应的近卫军单位控制。
 
-![btnews_1019_2](https://storage.mdark.org/btnews/btnews/1001_1100/1019/btnews_1019_2.webp)
+![btnews_1019_2](https://s3.mdark.org/btnews/btnews/1001_1100/1019/btnews_1019_2.webp)
 
 
 
@@ -96,7 +96,7 @@ text_source: asr
 
 火枪的核心技术不是火药。黑火药的燃烧速度很差，只有在坚固的封闭空间内，才能发挥出足够的杀伤力。所以，火枪的威力，和金属加工能力直接相关。农业时代后期，欧洲在锻铁质量方面有相对优势，所以最先开发出实用化的火枪，颠覆了封建制度。
 
-![btnews_1019_3](https://storage.mdark.org/btnews/btnews/1001_1100/1019/btnews_1019_3.webp)
+![btnews_1019_3](https://s3.mdark.org/btnews/btnews/1001_1100/1019/btnews_1019_3.webp)
 
 
 
@@ -146,7 +146,7 @@ text_source: asr
 
 比如说，我常说中国要设置房产税，就是鼓励中国人用理性做出正确的博弈。因为房子和土地，都具有一定的天然垄断性，面对具体的需求，不能相互替代。如果没有房产税帮助长期定价，所有的房产交易，尤其是拆迁交易，都是单次博弈，很容易转化为钉子户和黑社会的暴力冲突。
 
-![btnews_1019_4](https://storage.mdark.org/btnews/btnews/1001_1100/1019/btnews_1019_4.webp)
+![btnews_1019_4](https://s3.mdark.org/btnews/btnews/1001_1100/1019/btnews_1019_4.webp)
 
 
 
@@ -180,7 +180,7 @@ text_source: asr
 
 反过来说，如果普通的自由劳动力没有生产价值，也没有足够的反抗破坏力，自由、平等以及其他的普世价值还会稳定吗？这在AI时代并没有确定答案。
 
-![btnews_1019_5](https://storage.mdark.org/btnews/btnews/1001_1100/1019/btnews_1019_5.webp)
+![btnews_1019_5](https://s3.mdark.org/btnews/btnews/1001_1100/1019/btnews_1019_5.webp)
 
 
 
@@ -216,7 +216,7 @@ text_source: asr
 
 如果平等社会无论如何无法维持，普通人就没必要执着维护过去200多年形成的普世价值。至少在宏观上放弃强制平等，才可能在局部保持稳定生活。这方面，我也见过很多类似的反面例子。比如说，第一代进入工业社会的农村青年，往往会执着于农村熟人社会面子，把财富都用来回乡盖房子，反而损失了在工业社会立足的机会。
 
-![btnews_1019_6](https://storage.mdark.org/btnews/btnews/1001_1100/1019/btnews_1019_6.webp)
+![btnews_1019_6](https://s3.mdark.org/btnews/btnews/1001_1100/1019/btnews_1019_6.webp)
 
 
 
@@ -228,7 +228,11 @@ text_source: asr
 
 就在AI革命的同时，还有一场几乎平行的技术革命，也在挑战人类独特的价值。可以帮助我们思考对付AI革命的态度。
 
-自从1954年第一次人体器官移植手术以来，人类就是唯一的移植器官消费者，也是唯一的移植器官“生产”者。所以，在器官移植领域，人类社会也爆发了类似于历史上关于粮食、土地、财富的矛盾。理性的应对方案，是想办法保持“生产”的积极性，有序分配消费资格。
+自从1954年第一次人体器官移植手术以来，人类就是唯一的移植器官消费者，也是唯一的移植器官“生产”者。
+
+[《HRSA：History of organ transplantation》](https://www.hrsa.gov/optn/patients/organ-transplants/history)
+
+所以，在器官移植领域，人类社会也爆发了类似于历史上关于粮食、土地、财富的矛盾。理性的应对方案，是想办法保持“生产”的积极性，有序分配消费资格。
 
 有的国家，因此建立了激励政策，比如说默认领取驾照的人会在死后捐献器官，只有本人明确拒绝才能退出捐赠计划。也有的国家，比如说中国，法律上回避器官捐赠的义务，也不约束使用器官的权利。结果就是犯人和少量捐赠者的器官，进入一个不算透明的市场，客观上刺激了器官黑市的出现。
 
@@ -238,11 +242,15 @@ text_source: asr
 
 但与其同时，从179期节目开始，我们不断关注动物器官向人类的移植。之前的节目介绍过，一旦用转基因技术解决了排异反应问题，猪的器官还要胜过人类器官。因为人类养猪的历史悠久，已经掌握了把猪快速养到几十公斤的技术，几个月时间就可以让猪接近人的体重，让猪的器官大小适合移植。哪怕是打破一切伦理限制，养殖人类用于移植，也没有这么方便。
 
-![btnews_1019_7](https://storage.mdark.org/btnews/btnews/1001_1100/1019/btnews_1019_7.webp)
+![btnews_1019_7](https://s3.mdark.org/btnews/btnews/1001_1100/1019/btnews_1019_7.webp)
 
 
 
 这就是技术进步打破了人类的生产垄断地位，也颠覆了之前所有的假设。2025年，中美两国都有人类移植猪器官的成功案例，很可能我之前所有的讨论，所有的制度建议都因此失去价值。
+
+[《中国科学院：中国完成全球首例基因编辑猪全肝移植手术》](https://english.casad.cas.cn/newsroom/ma/202501/t20250110_898265.html)
+
+[《Mass General：World’s First Genetically-Edited Pig Kidney Transplant into Living Recipient》](https://www.massgeneral.org/news/press-release/worlds-first-genetically-edited-pig-kidney-transplant-into-living-recipient?blaid=5889879)
 
 但我并不知道猪器官普及到日常医疗要多长时间，所以，我作为普通人，还是两手准备，既要在当前的条件下讨论现代人的权力和义务。也要考虑在未来技术条件下，如何寻求更大的生活自由。
 
