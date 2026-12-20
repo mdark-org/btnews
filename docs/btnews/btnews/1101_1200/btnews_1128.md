@@ -188,7 +188,7 @@ proofread: true
 
 外国人不能投票，不能罢工，跟本土公民结婚也要政府审批，如果有意见就会被直接驱逐出境。比如说2012年，几十名中国公交车司机认为收入不合理组织罢工，全部赶回中国。
 
-[新加坡人力部：工作准证持有人婚姻规定](https://www.mom.gov.sg/faq/work-permit-for-foreign-worker/what-are-the-marriage-and-pregnancy-regulations-for-wp-holders-in-singapore)
+[What are the marriage and pregnancy regulations for Work Permit holders in Singapore?](https://www.mom.gov.sg/faq/work-permit-for-foreign-worker/what-are-the-marriage-and-pregnancy-regulations-for-wp-holders-in-singapore)
 [Singapore 2012 Human Rights Report](https://www.justice.gov/eoir/media/319551/dl?inline=)
 
 现在新加坡劳动年龄人口总共是400万，本土有投票权的200万，外来的200万，基本上相等，所以底层工作可以全部扔给外国人，本国公民基本上都处于中产阶层。
