@@ -6,7 +6,7 @@ date: 1775991344
 index: "1041"
 bvid: BV1mSDDBUEXV
 ytid: gkZZgtQPo6g
-text_source: wechat
+text_source: asr
 proofread: true
 ---
 大家好，2026年4月12日星期日，欢迎收看1041期睡前消息，请静静介绍话题。
