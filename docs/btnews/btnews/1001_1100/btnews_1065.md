@@ -1,7 +1,7 @@
 ---
 title: "【睡前消息1065】网瘾学校在第三层 精神病院是第四层"
 description: "网瘾学校所处的社会生态位"
-tags: []
+tag: []
 date: 1781271947
 index: "1065"
 bvid: BV1AQJ56YER7
