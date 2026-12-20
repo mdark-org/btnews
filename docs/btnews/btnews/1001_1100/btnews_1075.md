@@ -22,6 +22,8 @@ proofread: true
 
 5月底，有一群人冲进西开普省一条移民街，挨家挨户砸门放火，点燃大片移民棚屋。南非政府紧急下场，安置了四百多名难民。莫桑比克和马拉维政府随后确认，多名本国公民因为袭击死亡。随后一个多月，暴动还在持续。截止6月24日，光是莫桑比克就接回了几百名难民。
 
+[Anti-immigration protesters march in South Africa, as some immigrants leave the country](https://apnews.com/article/0ba4b5c3e797e0ac018f9e3f06101c34)
+
 一条假信息能惹出大麻烦，只能说明一件事，南非的社会矛盾已经激化，有一大批人愿意相信符合自己立场的假消息，甚至还有背后的组织者想利用矛盾获取更大的利益。
 
 睡前消息第[890期](https://mdark.org/docs/btnews/0801_0900/btnews_0890)节目提到，1994年南非结束了种族隔离时代，当地黑人开始掌权。随着国际层面结束了抵制和制裁，同时正好中国经济井喷，全球大宗商品进入二战后最长一段上涨周期。南非经济随后出现了一波相对繁荣期，当地人过上了一段好日子。但是，我也说，南非经济长期不看好。
@@ -38,6 +40,10 @@ proofread: true
 
 过去近20年，每隔六七年，南非就会爆发大规模骚乱，攻击外来移民。比如说2008年，南非人攻击津巴布韦外来务工群体，60多人死亡。2015年，南非又发生全国反移民骚乱，4人死亡，几百家外国人商铺被洗劫，几千名外国人被迫逃难。虽然南非人的口号一直是“反对非法移民”，但一旦闹起来，没人区分移民到底合不合法。所以每次街头出现游行，中国商人也第一时间关门。
 
+[World Report 2009: South Africa](https://www.hrw.org/world-report/2009/country-chapters/south-africa)
+
+[World Report 2016: South Africa](https://www.hrw.org/world-report/2016/country-chapters/south-africa)
+
 ![1075配图1](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1075/images/03.webp)
 
 民间普遍的情绪，会成为上层社会的政治工具。今年排外游行的核心人物，是南非一位电视节目制作人雅辛塔。在职业生涯初期，雅辛塔政治态度还比较温和，关注本地黑人跟印度裔社区之间的矛盾，组织不少活动缓解冲突。最近几年，南非经济越来越差，雅辛塔转变立场，开始煽动排外情绪。雅辛塔公开表示，南非人日子过得不好，就是因为外国人太多，抢占了社会资源，必须尽快清理。
@@ -48,11 +54,17 @@ proofread: true
 
 6月30日，南非警方部署了3万多名执法人员、20万私人安保人员，逮捕了900多人，在全国维护秩序。按照警方通报，除了少数地区发生暴力事件，绝大多数游行都以“和平方式”结束。国防部长随后表态，部队随时可以出动，镇压暴乱。
 
+[South African Police confirms Arrests for Looting and Attempted Looting, Urges Peaceful Demonstrations](https://www.gov.za/news/media-statements/south-african-police-confirms-arrests-looting-and-attempted-looting-urges)
+
+[Government on peaceful protests against irregular migration in South Africa](https://www.gov.za/news/media-statements/government-peaceful-protests-against-irregular-migration-south-africa-30-jun)
+
 ![1075配图2](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1075/images/04.webp)
 
 但长期来看，反移民情绪一定会被国大党的敌人利用，形成政治压力。这次排外游行，几个反对党都出现在游行现场，支持民众示威。其中最大牌支持者，还是国大党的老同志，前总统雅各布·祖马。
 
 在国大党内部，祖马算是老资历了，1959年就加入了国大党，参与黑人反抗运动。1961年，祖马被白人政府逮捕，送到罗本岛监狱坐了10年牢。当时几乎所有国大党高层，都被关在罗本岛监狱，包括南非国父曼德拉，以及前总统姆贝基。跟领袖一起坐过牢，就是21世纪最大的政治资本。70年代祖马被释放，流亡到莫桑比克和赞比亚，一边坚持反抗事业，一边在国大党内部晋升。
+
+[Former President Jacob Zuma](https://www.thepresidency.gov.za/former-president-jacob-zuma)
 
 1990年，白人政府因为外界压力，撤销了对国大党限制令，祖马第一批回国，跟白人政府谈判接管南非政权。这个时候，曼德拉已经72岁，祖马还不到50岁，被认为是国大党接班人。1994年新南非建国，祖马当上了国大党主席，随后一直作为姆贝基的副手担任副总统。2009年，祖马斗倒了老战友姆贝基，自己当总统。
 
@@ -84,9 +96,11 @@ proofread: true
 
 祖马搞民族主义，很快抵消了自己的腐败事件，带来了选票。2024年南非大选期间，MK拿到了58个议席，变成国会第三大党。国大党少了71个议席，全靠拉拢小党派，才能够勉强继续执政。
 
+[Results Report - National](https://results.elections.org.za/home/NPEPublicReports/1334/National%20Ballot/Results%20Report/National.pdf#page=1)
+
 ![1075配图8](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1075/images/09.webp)
 
-这次南非排外游行，虽然国大党的反对党都在蹭热度，但是MK态度最积极。早在游行发动前，MK党高层就跑出来放话，说排外情绪可以理解。MK表示，非法移民挤占了大量工作岗位，制造毒品和暴力犯罪问题。等到游行发动起来，MK又号召所有党员集体参与，强迫本地商户辞退外籍员工，一起 “夺回本土城市” 。
+这次南非排外游行，虽然国大党的反对党都在蹭热度，但是MK态度最积极。早在游行发动前，MK党高层就跑出来放话，说排外情绪可以理解。MK表示，非法移民挤占了大量工作岗位，制造毒品和暴力犯罪问题。等到游行发动起来，MK又号召所有党员集体参与，强迫本地商户辞退外籍员工，一起“夺回本土城市”。
 
 作为老政客，祖马也知道群众运动容易失控，导致自己对暴力事件负责。所以他指挥MK党一边宣传参与游行，一边表示自己跟游行活动没有组织联系，也就是“只参与、不组织”。可以想象，一旦游行演变成大屠杀，或者军队采取强硬政策，MK党马上就会切割，表示不认可违法暴力活动。
 
@@ -98,7 +112,13 @@ proofread: true
 
 上世纪80年代，美国黑人政治地位提升，掀起了“南非撤资行动”，呼吁美国制裁南非政府。1986年，美国通过了《全面反种族隔离法》，禁止向南非投资。1988年，美国政府要求所有美国企业离开南非，导致239亿美元资本流出。南非政权从这个时候就陷入债务危机，不得不释放曼德拉，跟国大党进行和平谈判。
 
+[Comprehensive Anti-Apartheid Act of 1986](https://www.congress.gov/bill/99th-congress/house-bill/4868/summary/19)
+
 等到新南非建国，西方政府继续释放善意，希望把南非打造成西方价值观的正面典型。1993年南非首次民主大选前，国际货币基金组织提供了8.5亿美元贷款，帮助稳定社会秩序。曼德拉当上总统没几天，克林顿马上宣布，美国未来三年要在南非投资6亿美元，帮黑人社区新建住房。2000年开始，美国又跟撒哈拉以南非洲国家签订了《增长与机遇法案》，当地向美国出口商品可以免税。
+
+[The Fund in 1993/94](https://www.elibrary.imf.org/display/book/9781451944938/ch02.xml)
+
+[Statement from Ambassador Jamieson Greer on the Reauthorization of the African Growth and Opportunity Act](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/february/statement-ambassador-jamieson-greer-reauthorization-african-growth-and-opportunity-act)
 
 ![](https://s3.mdark.org/docs/btnews/btnews/1001_1100/btnews_1075/images/10.webp)
 
@@ -106,11 +126,19 @@ proofread: true
 
 南非结束种族隔离以后，当地人民过了几年好日子，很大一部分原因就是西方社会的资助。21世纪，南非因为地理问题，跟不上北半球的产业升级，就更依赖外交资源。到现在为止，南非向美国和欧洲出口商品，大部分种类还是可以免税，全靠当年的两份贸易协定。其中美国签订的《增长与机遇法案》，每年都要续签。特朗普虽然要威胁取消这份法案，今年2月还是签字确认，有效期延长一年。
 
-睡前消息第1072期提到，南非电网陈旧，经常停电。就在2021年，[美国和欧盟共同宣布](https://www.gov.uk/government/news/joint-statement-international-just-energy-transition-partnership)，给南非提供85亿低息贷款，支持南非淘汰煤电。去年11月，[世界银行](https://www.worldbank.org/en/news/press-release/2025/11/07/world-bank-supports-first-program-for-results-in-south-africa-to-boost-urban-service-delivery)又借给南非将近10亿美金，进行旧城改造，改善贫民生活条件。
+睡前消息第1072期提到，南非电网陈旧，经常停电。就在2021年，美国和欧盟共同宣布，给南非提供85亿低息贷款，支持南非淘汰煤电。去年11月，世界银行又借给南非将近10亿美金，进行旧城改造，改善贫民生活条件。
+
+[South Africa establishes a historic international partnership to support a just transition](https://www.thepresidency.gov.za/south-africa-establishes-historic-international-partnership-support-just-transition)
+
+[World Bank Supports First Program-for-Results in South Africa to Boost Urban Service Delivery](https://www.worldbank.org/en/news/press-release/2025/11/07/world-bank-supports-first-program-for-results-in-south-africa-to-boost-urban-service-delivery)
 
 对比其他非洲国家的待遇，可以看到民族和解的价值。比如说津巴布韦，强行没收白人土地，剥夺外资股权，民族解放反而变成了外交负资产。2001年，美国国会通过《津巴布韦民主法案》，明确规定除非津巴布韦举行民主选举，否则今后国际金融组织讨论援助措施，美国代表必须投反对票。接下来十多年，津巴布韦一笔国际贷款都拿不到，恶性通胀创造了历史记录。
 
+[Zimbabwe Democracy and Economic Recovery Act of 2001](https://www.congress.gov/bill/107th-congress/senate-bill/494)
+
 又比如说，南非有一个邻国赞比亚，2020年底受到新冠疫情冲击，出现债务违约。赞比亚花了四年时间，才从IMF借到另一笔钱。南非当时同样出现债务危机，新冠疫情当年，就拿到了43亿美元。
+
+[South Africa: Request for Purchase Under the Rapid Financing Instrument—Press Release; Staff Report; and Statement by the Executive Director for South Africa](https://www.imf.org/en/Publications/CR/Issues/2020/07/28/South-Africa-Request-for-Purchase-under-the-Rapid-Financing-Instrument-Press-Release-Staff-49612)
 
 如果南非政府调整自己的立场，强硬对待非法移民，以南非社会现在的状态，几乎可以肯定立刻会出现普遍的暴力事件，甚至可能有失控的屠杀。这必然导致过去几十年的国际声望全部清零，上面提到的国际援助都快速消失。对于南非经济来说，这比非法移民带来的害处要大十倍、百倍。
 
