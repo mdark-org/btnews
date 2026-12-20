@@ -6,7 +6,7 @@ tag: []
 date: 1775214552
 bvid: BV1Q39uB5ES7
 index: "1037"
-text_source: wechat
+text_source: asr
 proofread: true
 ---
 大家好，2026年4月3日星期五，欢迎收看1037期睡前消息，请静静介绍话题。
