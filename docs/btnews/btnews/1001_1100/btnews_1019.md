@@ -230,7 +230,9 @@ text_source: asr
 
 自从1954年第一次人体器官移植手术以来，人类就是唯一的移植器官消费者，也是唯一的移植器官“生产”者。
 
-[《HRSA：History of organ transplantation》](https://www.hrsa.gov/optn/patients/organ-transplants/history)所以，在器官移植领域，人类社会也爆发了类似于历史上关于粮食、土地、财富的矛盾。理性的应对方案，是想办法保持“生产”的积极性，有序分配消费资格。
+[《HRSA：History of organ transplantation》](https://www.hrsa.gov/optn/patients/organ-transplants/history)
+
+所以，在器官移植领域，人类社会也爆发了类似于历史上关于粮食、土地、财富的矛盾。理性的应对方案，是想办法保持“生产”的积极性，有序分配消费资格。
 
 有的国家，因此建立了激励政策，比如说默认领取驾照的人会在死后捐献器官，只有本人明确拒绝才能退出捐赠计划。也有的国家，比如说中国，法律上回避器官捐赠的义务，也不约束使用器官的权利。结果就是犯人和少量捐赠者的器官，进入一个不算透明的市场，客观上刺激了器官黑市的出现。
 
