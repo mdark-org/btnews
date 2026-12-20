@@ -7,7 +7,6 @@ tag: []
 bvid: BV1dBqwBREH7
 ytid: "BHHfhRusAD8"
 text_source: wechat
-proofread: true
 ---
 
 
