@@ -13,7 +13,9 @@ proofread: true
 
 大家好，2026年2月3日星期二，欢迎收看1014期睡前消息。请静静介绍话题。
 
-1月16日，越南第一个本土半导体芯片制造厂开始动工建设。督工，你怎么评价越南的半导体项目？\n\n[越南政府：越南首座国产芯片工厂开工建设](https://en.baochinhphu.vn/viet-nam-starts-construction-of-first-domestic-chip-plant-111260116145225385.htm)
+1月16日，越南第一个本土半导体芯片制造厂开始动工建设。督工，你怎么评价越南的半导体项目？
+
+[越南政府：越南首座国产芯片工厂开工建设](https://en.baochinhphu.vn/viet-nam-starts-construction-of-first-domestic-chip-plant-111260116145225385.htm)
 
 睡前消息第994期提到，按城市化水平计算，越南接近中国的2000年。按GDP算，越南相当于2010年的中国。越南这次建半导体厂，也是中国2010年在做的事。
 
