@@ -1,7 +1,6 @@
 ---
 title: "【睡前消息1129】横向经费自娱自乐 美国经验不能照搬"
-description: ""
-tags: []
+tag: []
 date: 1794315533
 bvid: BV1nWW36fEsk
 ytid: 5GJOJMQ41CQ
