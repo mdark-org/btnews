@@ -6,7 +6,7 @@ date: 1776597282
 index: "1044"
 bvid: BV1aidoBnEMZ
 ytid: ynW3cUTvl-A
-text_source: wechat
+text_source: asr
 ---
 ### 一、美国互联网判例与230条款的背景
 
