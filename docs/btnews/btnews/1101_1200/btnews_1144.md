@@ -2,7 +2,7 @@
 title: "【睡前消息1144】捏土耳其软柿子 听印尼总统八卦"
 description: "1 土耳其当代民族主义神话的来源。
 2 印尼两任总统斗争回顾"
-tags: []
+tag: []
 date: 1797336952
 bvid: BV1drUKzEE8h
 index: "1144"
