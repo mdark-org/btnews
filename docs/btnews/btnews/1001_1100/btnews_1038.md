@@ -5,7 +5,7 @@ tag: []
 date: 1775385742
 bvid: BV12HSUBKEcH
 index: "1038"
-text_source: asr
+text_source: wechat
 proofread: true
 ---
 ### 速效救心丸的药效与临床研究
