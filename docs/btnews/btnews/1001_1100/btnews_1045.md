@@ -2,7 +2,7 @@
 title: "【睡前消息1045】特朗普拆风电 泰国人不生娃"
 description: "1 美国能源政策。\n2 泰国未富先老"
 index: "1045"
-tags: []
+tag: []
 date: 2026-04-21
 bvid: BV1oUdUBuEfw
 ytid: "CRMhPMBJ1RQ"
