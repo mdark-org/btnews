@@ -6,7 +6,7 @@ tag: []
 date: 2026-04-21
 bvid: BV1oUdUBuEfw
 ytid: "CRMhPMBJ1RQ"
-text_source: wechat
+text_source: asr
 ---
 大家好，2026年4月21日星期二，欢迎收看第1045期睡前消息。请静静介绍话题。
 
