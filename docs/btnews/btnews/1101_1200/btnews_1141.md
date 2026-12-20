@@ -1,7 +1,7 @@
 ---
 title: "【睡前消息1141】废出口退税 补财政缺口"
 description: "2026年底，讨论中国出口退税制度的合理性。"
-tags: []
+tag: []
 date: 1796728493
 bvid: BV1JkCFzdEAb
 index: "1141"
