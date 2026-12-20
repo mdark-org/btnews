@@ -1,7 +1,7 @@
 ---
 title: "【睡前消息1138】美帝国撤退  1岁婴儿硬扛埃博拉"
 description: "刚果盆地埃博拉疫情分析"
-tags: []
+tag: []
 date: 1796128035
 bvid: BV1iW1ez9EX8
 ytid: rZBKnsRFH-Y
@@ -15,6 +15,8 @@ proofread: true
 
 11月27日，乌干达病毒研究所启动非洲首个本迪布焦型埃博拉病毒的mRNA疫苗I期临床试验。试验疫苗由莫德纳公司开发，准备招募224名1岁至65岁健康志愿者，观察安全性和免疫原性，接种后随访一年。
 
+[Africa's First Moderna mRNA Phase 1 Bundibugyo Ebola Virus Vaccine Trial Launched](https://uvri.go.ug/news/africas-first-moderna-mrna-phase-1-bundibugyo-ebola-virus-vaccine-trial-launched/)
+
 督工，这次开发的疫苗能够解决非洲的埃博拉疫情吗？
 
 很难，疫苗的开发速度推进太快，但是相对疫情已经太慢了。
@@ -24,6 +26,8 @@ proofread: true
 乌干达这次试验的名字是Tumaini，斯瓦希里语的意思是希望。I期就要招募1到65岁的实验者，这说明情况不是一般的危急。
 
 同时，世卫组织的相关技术咨询小组提出建议，不要等I期试验结果了，直接推动II期和III期的环围接种研究，也就是确诊患者的密切接触者，再加上高风险的医护人员，现在就要打不成熟的疫苗了。
+
+[Ebola vaccines](https://www.who.int/news-room/questions-and-answers/item/ebola-vaccines)
 
 从临床试验到正式使用，这个疫苗的开发流程都采用了应急伦理框架，突破了传统的临床试验伦理标准。
 
