@@ -1,7 +1,7 @@
 ---
 title: "不朽凡人02丨 长护险来了，别错过【睡前消息1142】"
 description: "中国正在推行的长护险制度分析。"
-tags: []
+tag: []
 date: 1796990964
 bvid: BV16UC4ziEPA
 index: "1142"
