@@ -1,5 +1,5 @@
 ---
-title: 睡前消息1011期文稿：治愈乙肝 跨国企业未必能赚钱
+title: 【睡前消息1011】治愈乙肝 跨国企业未必能赚钱
 date: 2026-01-30T17:20:38+08:00
 index: "1011"
 description: 分析葛兰素史克的乙肝新药
@@ -16,7 +16,9 @@ proofread: true
 
 大家好，2026年1月27日星期二，欢迎收看1011期睡前消息。请静静介绍话题：
 
-新年7日，英国制药公司葛兰素史克宣布，正在研究的一款乙肝疗法完成三期临床试验，证实有效。乙肝患者使用新产品， 6个月时间，可以实现功能性痊愈。\n\n[葛兰素史克：Hibsago（bepirovirsen）在中国获批的公告](https://www.gsk.com/en-gb/media/press-releases/hibsago-bepirovirsen-approved-in-china-as-a-first-in-class-functional-cure-for-chronic-hepatitis-b-chb)
+新年7日，英国制药公司葛兰素史克宣布，正在研究的一款乙肝疗法完成三期临床试验，证实有效。乙肝患者使用新产品， 6个月时间，可以实现功能性痊愈。
+
+[葛兰素史克：Hibsago（bepirovirsen）在中国获批的公告](https://www.gsk.com/en-gb/media/press-releases/hibsago-bepirovirsen-approved-in-china-as-a-first-in-class-functional-cure-for-chronic-hepatitis-b-chb)
 
 督工，你怎么评价葛兰素史克的新药？
 
