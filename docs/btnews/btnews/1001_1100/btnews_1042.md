@@ -6,7 +6,7 @@ date: 1776169398
 index: "1042"
 bvid: BV17KQgBDEK3
 ytid: 2Lkip3nuA_o
-text_source: wechat
+text_source: asr
 ---
 ### 采茶女工的待遇与生存状态
 
