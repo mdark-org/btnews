@@ -1,7 +1,7 @@
 ---
 title: "【睡前消息1128】理性的任性 新加坡公务员自我加薪"
 description: "分析当前新加坡统治秩序"
-tags: []
+tag: []
 date: 1794139571
 bvid: BV19uW76YE7B
 ytid: tL5q5Z_3xJo
@@ -15,9 +15,9 @@ proofread: true
 
 最近几天，新加坡政府推出两项新政策。首先是延迟退休，法定退休年龄从64岁提高到65岁，同时鼓励退休员工再就业，一直干到70岁；其次是给公务员加工资。新加坡公务员的工资一直是全球最高水平，今年普遍再涨2%以上，如果是部长级的高官涨得更多，涨幅高达64%。比如说新加坡总理黄循财，涨薪之后年薪360万新元，折合人民币1800万。
 
-[CNA：退休年龄调整](https://www.channelnewsasia.com/singapore/older-workers-senior-flexible-jobs-retirement-age-6485981)
-[公共服务署：公务员调薪](https://www.psd.gov.sg/newsroom/eligible-civil-servants-to-receive-salary-adjustments-of-2-percent-to-9-percent/)
-[CNA：政治人物薪酬调整](https://www.channelnewsasia.com/singapore/ministerial-salaries-million-increase-lawrence-wong-6368681)
+[Raising of retirement and re-employment ages bumped forward to 2029, with more flexible jobs for older workers - CNA](https://www.channelnewsasia.com/singapore/older-workers-senior-flexible-jobs-retirement-age-6485981)
+[Eligible civil servants to receive salary adjustments of 2% to 9% | Public Service Division](https://www.psd.gov.sg/newsroom/eligible-civil-servants-to-receive-salary-adjustments-of-2-percent-to-9-percent/)
+[Ministerial salaries to increase by up to 9% to S$1.2m, lower than review committee's recommendation - CNA](https://www.channelnewsasia.com/singapore/ministerial-salaries-million-increase-lawrence-wong-6368681)
 
 任何一条新政策如果换在其他国家，都可能会出现大问题。比如说法国2023年计划延迟退休，上百万人上街抗议；而新加坡旁边的印度尼西亚，去年准备给公务员加工资，年轻人打着海贼王的旗帜上街闹事。
 
@@ -29,7 +29,7 @@ proofread: true
 
 不能完全这么说。新加坡的执政党是人民行动党，法律上来说并没有特殊地位。到了实际操作层面，反对党也有充分的活动空间，允许公开竞选，甚至可以占据议会席位。工人党是一个主要的反对党，2020年新加坡大选，工人党在 8 个选区跟行动党正面竞争，拿到了10个议席。
 
-[CNA：2020年大选结果](https://www.channelnewsasia.com/singapore/ge2020-general-election-final-result-pap-wp-952471)
+[GE2020: PAP wins with 61.24% of vote; WP claims two GRCs including new Sengkang GRC - CNA](https://www.channelnewsasia.com/singapore/ge2020-general-election-final-result-pap-wp-952471)
 
 听名字就能知道，工人党是一个左翼政党，竞选纲领倾向于底层直接的生活需求，比如说规定最低工资、提高医保额度、降低物价。放在欧洲、美国，甚至是日本、韩国，这样一个反对党肯定会利用推迟退休年龄的机会发动抗议。
 
@@ -43,8 +43,8 @@ proofread: true
 
 1966年，新加坡反对党领袖谢太宝策划街头抗议，被预防性逮捕。谢太宝一直不肯认罪，行动党政府也不在乎，每两年续签拘留令，把谢太宝关了32年，这在全世界也是数得着的政治犯。
 
-[Amnesty International](https://www.amnesty.org/en/wp-content/uploads/2021/06/asa360061998en.pdf)
-[The Straits Times](https://www.straitstimes.com/politics/political-activists-opposition-politicians-nominate-former-political-detainee-chia-thye-poh)
+[RESTRICTIONS ON SINGAPORE'S LONGEST-SERVING POLITICAL PRISONER LIFTED](https://www.amnesty.org/en/wp-content/uploads/2021/06/asa360061998en.pdf)
+[Political activists, opposition politicians nominate former political detainee Chia Thye Poh for Nobel Peace Prize | The Straits Times](https://www.straitstimes.com/politics/political-activists-opposition-politicians-nominate-former-political-detainee-chia-thye-poh)
 
 工人党自己也体验过《内部安全法》的力度。1987年，新加坡有一批天主教社工跟外籍劳工联系，帮助他们争取加薪；同时还有一批海归律师和艺术家，公开批评行动党政府限制言论自由，帮助工人党出版党报。到了5月份，行动党抓了22个人关进拘留所。按照行动党政府的说法，这些年轻人拿工人党和天主教会做掩护，想要颠覆新加坡的政治体制，建立一个马克思主义的国家。
 
@@ -84,7 +84,7 @@ proofread: true
 
 比如说，新加坡现在没有最低工资制度，只有各个行业的职称工资。如果劳动者没有通过任何对应岗位的技能测试，那就只能凭借供求关系拿钱，拿再低的工资也合法。
 
-[新加坡人力部](https://www.mom.gov.sg/employment-practices/progressive-wage-model/what-is-pwm)
+[What is the Progressive Wage Model](https://www.mom.gov.sg/employment-practices/progressive-wage-model/what-is-pwm)
 
 工人党作为一个左翼政党，核心竞选纲领之一就是要在新加坡推行最低工资制度。2020年，世界银行的经济学家林志蔚加入工人党，当选了国会议员。林志蔚第一次参加国会辩论，就凭借自己的经济学背景，再次要求设置最低工资。他表示，有研究结果证明，最低工资不会影响就业。
 
@@ -110,7 +110,7 @@ proofread: true
 
 工人党的竞选口号之一是给公民争取工作机会，所以工人党议员向行动党政府要数据，要求确认其中给本国公民提供了多少岗位。行动党内阁的贸工部长当场表示：“我可以给你这个数据，但是我请问，你要这个数据的目的是什么？是不是暗示新加坡公民和无国籍的永久居民有矛盾呢？”
 
-[CNA：2020年国会关于公民与永久居民就业数据的交锋](https://www.channelnewsasia.com/singapore/chan-chun-sing-pritam-singh-spar-in-parliament-over-data-distribution-new-jobs-among-sporeans-and-non-citizens-5690421)
+[Chan Chun Sing, Pritam Singh spar in Parliament over data on distribution of new jobs among S'poreans and non-citizens - CNA](https://www.channelnewsasia.com/singapore/chan-chun-sing-pritam-singh-spar-in-parliament-over-data-distribution-new-jobs-among-sporeans-and-non-citizens-5690421)
 
 在新加坡政治气氛下，行动党贸工部长这段话是很直白的威胁了。因为按照新加坡的刑法，如果言论可能挑起阶层或者种族矛盾，就可以定罪了，刑期3年。虽然威胁不等于起诉，但是作为成年人，谁都知道自己已经碰到了行动边界，对话到此为止。
 
@@ -144,8 +144,8 @@ proofread: true
 
 很显然，这种制度不利于小党，有利于执政经验丰富的人民行动党。工人党作为最大的反对党，2025年只凑出了26个人参选，连总议席的三分之一都填不满。在新加坡东部有个马林百列集选区，工人党经营了十几年，从行动党的铁票仓变成了摇摆区。到了提名日当天，工人党因为人手不够，被迫放弃了马林百列选区，让这个行动党直接胜选。
 
-[CNA：2025年大选候选人名单](https://www.channelnewsasia.com/singapore/ge2025-who-contesting-where-at-a-glance-5080186)
-[The Straits Times：工人党对2025年选区部署的说明](https://www.straitstimes.com/singapore/politics/pritam-singh-had-hoped-wp-would-tip-one-or-two-more-constituencies-at-ge)
+[GE2025: Who's contesting where, at a glance - CNA](https://www.channelnewsasia.com/singapore/ge2025-nomination-day-who-contest-where-grc-smc-parliament-5080186)
+[Pritam Singh had hoped WP would ‘tip one or two more constituencies’ at GE2025 | The Straits Times](https://www.straitstimes.com/singapore/politics/pritam-singh-had-hoped-wp-would-tip-one-or-two-more-constituencies-at-ge)
 
 最直接的作弊手段是调整选区边界。睡前消息959期介绍过，每隔10年，美国就会进行一次人口普查，然后重新调整选区。美国政党为了扩大优势、打击对手，经常搞出一些奇形怪状的选区，让自己用最小的优势赢下了最多的席位。
 
@@ -165,8 +165,8 @@ proofread: true
 
 至于说行动党自己，根本不需要在乎这9天限制，因为全国所有基层组织都归人民协会管，而这个人民协会又是总理办公室直接控制。就算行动党输掉了某个集选区，当地居委会还是要听自己的，行动党完全可以用居委会的名义给老人发慰问金、主持社区活动。
 
-[新加坡政府目录](https://www.sgdi.gov.sg/ministries/mccy/statutory-boards/pa)
-[《人民协会法》](https://sso.agc.gov.sg/Act/PAA1960?ProvIds=pr4-.)
+[Singapore Government Directory: People's Association](https://www.sgdi.gov.sg/ministries/mccy/statutory-boards/pa)
+[People's Association Act 1960](https://sso.agc.gov.sg/Act/PAA1960?ProvIds=pr4-.)
 
 最近几年，互联网改变了全世界的选举模式，很多国家都有政治新人通过网络媒体快速拿到影响力，很多人甚至打败了老牌建制派，成为政府首脑。比如说睡前消息1033期节目介绍了尼泊尔新任总理沙阿。这个沙阿以前是个土木工程师，兼职做说唱歌手，通过在网络上抨击现政府，当上了加德满都市长。
 
@@ -184,12 +184,12 @@ proofread: true
 
 新加坡现在是604万人。在一个正常国家，600多万总人口，起码有100多万底层劳动者，比如说环卫工、建筑工人。但是新加坡这600多万人，有240万根本就没有投票权，其中186万是拿工作签证的，只是来打工挣钱，还有54万人拿绿卡，花钱买的身份。
 
-[新加坡人口简报2026](https://www.population.gov.sg/media-centre/population-in-brief-2026/)
+[Population in Brief 2026](https://www.population.gov.sg/media-centre/population-in-brief-2026/)
 
 外国人不能投票，不能罢工，跟本土公民结婚也要政府审批，如果有意见就会被直接驱逐出境。比如说2012年，几十名中国公交车司机认为收入不合理组织罢工，全部赶回中国。
 
 [新加坡人力部：工作准证持有人婚姻规定](https://www.mom.gov.sg/faq/work-permit-for-foreign-worker/what-are-the-marriage-and-pregnancy-regulations-for-wp-holders-in-singapore)
-[美国国务院《2012年人权报告》](https://www.justice.gov/eoir/media/319551/dl?inline=)
+[Singapore 2012 Human Rights Report](https://www.justice.gov/eoir/media/319551/dl?inline=)
 
 现在新加坡劳动年龄人口总共是400万，本土有投票权的200万，外来的200万，基本上相等，所以底层工作可以全部扔给外国人，本国公民基本上都处于中产阶层。
 
@@ -197,8 +197,8 @@ proofread: true
 
 除了房子，绝大多数新加坡公民的储蓄也被行动党控制了。新加坡法律强制规定，公民成年开始，每个月收入的将近37%强制打进了公积金账户。新加坡政府再用这笔钱全世界投资，每年派发最高4%的利息，65岁之后才能取本金。这让执政党多了一个控制公民的手段，也让公民期待政权稳定。
 
-[CPF Board：缴纳率](https://www.cpf.gov.sg/employer/employer-obligations/how-much-cpf-contributions-to-pay)
-[CPF Board：提取规则](https://www.cpf.gov.sg/service/article/when-can-i-withdraw-my-cpf-savings)
+[How much CPF contributions to pay](https://www.cpf.gov.sg/employer/employer-obligations/how-much-cpf-contributions-to-pay)
+[When can I withdraw my CPF savings?](https://www.cpf.gov.sg/service/article/when-can-i-withdraw-my-cpf-savings)
 
 最狠的一招是直接惩罚反对票。新加坡政府会定期组织邻里翻新计划，给老房子维修电梯、粉刷外墙。只有政府及时翻新，房价和房租才会涨。如果哪个选区支持率低，就会被公开惩罚。
 
@@ -218,7 +218,7 @@ proofread: true
 
 现任的总理黄循财就是典型的管培生，17岁被新加坡政府送到美国留学，回国进入贸工部，两年之后又进了财政部。2004年，黄循财32岁，担任卫生部医疗融资司司长，随后又做了李显龙的私人秘书。
 
-[黄循财履历](https://www.straitstimes.com/singapore/politics/8-things-to-know-about-lawrence-wong-the-paps-new-4g-leader)
+[Lawrence Wong to lead PAP's 4G team: 8 things to know about him | The Straits Times](https://www.straitstimes.com/singapore/politics/8-things-to-know-about-lawrence-wong-the-paps-new-4g-leader)
 
 李家原本选定的接班人是王瑞杰，被新加坡政府先后送到了剑桥和哈佛，一直读到硕士毕业。王瑞杰回国之后，先担任了李光耀秘书，40岁做了贸易工业部的常任秘书，4年之后担任了金融管理局局长。王瑞杰最后因为健康问题不能接班，就让黄循财递补，自己去当副总理。这几乎是行动党所有高官的标准履历。
 
@@ -240,8 +240,8 @@ proofread: true
 
 从最近变动来看，2011年选举，新加坡人嫌组屋建得慢、老人看病贵，行动党的得票率降到60%，属于历史最低。行动党立刻就宣布新建10万套组屋，老年公民看病全免费。到了2015年，得票率拉回到70%。
 
-[建屋发展局](https://www.hdb.gov.sg/about-us/our-story/our-history)
-[新加坡卫生部：先锋一代配套](https://www.moh.gov.sg/managing-expenses/schemes-and-subsidies/pioneer-generation-package/)
+[Our History](https://www.hdb.gov.sg/about-us/our-story/our-history)
+[Pioneer Generation Package | Ministry of Health](https://www.moh.gov.sg/managing-expenses/schemes-and-subsidies/pioneer-generation-package/)
 
 必胜的支持率对于执政党也是有参考作用的。同样的道理，普京虽然确信自己必然会赢得选举，也会允许相当一部分选民自由地表达反对态度。
 
