@@ -5,7 +5,7 @@ tag: []
 date: 1775561400
 bvid: BV1JqDeBXEjE
 index: "1039"
-text_source: asr
+text_source: wechat
 proofread: true
 ---
 识别语言：简体中文
