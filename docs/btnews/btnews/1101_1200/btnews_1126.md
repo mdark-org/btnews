@@ -1,7 +1,7 @@
 ---
 title: "【睡前消息1126】广东省和广宁省比空调，输给越南还能输谁？"
 description: "1 广东省遂溪县小学装空调矛盾。"
-tags: []
+tag: []
 date: 1793702892
 bvid: BV16u4g6cE3b
 ytid: rQPgoBKhVVo
