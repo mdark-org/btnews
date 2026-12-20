@@ -1,7 +1,7 @@
 ---
 title: "【睡前消息1135】每年300亿美元 日本动漫做对了什么"
 description: "日本动漫走向世界的原因"
-tags: []
+tag: []
 date: 1795517411
 bvid: BV11syfzKELD
 ytid: iJuUMsyld1k
@@ -58,6 +58,8 @@ Crunchyroll是2006年创立的企业，一开始是走野蛮生长路线，去�
 [Alleged Operators of HiAnime Piracy Ring Arrested in Vietnam with U.S. Support](https://torrentfreak.com/alleged-operators-of-hianime-piracy-ring-arrested-in-vietnam-with-u.s.-support/)
 
 当然，日本动漫也不是全靠索尼或者其他日本企业的平台去打开市场。美国流媒体平台也发现英语观众愿意看日本动漫，所以主动去找日本工作室买节目。今年年初，百合向动画电影《超时空辉夜姬》在全球走红，这就是网飞和日本方面的合作。网飞提供资金、参与开发，拿到了全球的独家首发权。
+
+[山下清悟、初の長編監督作品 オリジナルアニメーション『超かぐや姫！』1月22日(木)よりNetflixにて世界独占配信](https://about.netflix.com/ja/news/cosmic-princess-kaguya-announcement)
 
 《超时空辉夜姬》既不是全CG电影，也不是普通的手绘动画，它是3D预演加上大量2D手绘的混合制作方式，也就是先要进行虚拟演出，给复杂的镜头建立空间和动作框架，再由原画师加入手绘的表现。
 
