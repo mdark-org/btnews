@@ -6,6 +6,7 @@ date: 1780230491
 bvid: BV1eAVS6hEjK
 index: "1060"
 text_source: asr
+proofread: true
 ---
 ### 煤矿事故与煤炭产业的现状
 
