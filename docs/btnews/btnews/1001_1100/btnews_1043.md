@@ -6,7 +6,7 @@ date: 1776424966
 index: "1043"
 bvid: BV1rZdVBjEWA
 ytid: avGZ6EUWBzY
-text_source: wechat
+text_source: asr
 proofread: true
 ---
 ### 猪肉价格与猪周期
