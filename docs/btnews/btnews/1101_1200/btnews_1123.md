@@ -1,7 +1,7 @@
 ---
 title: "【睡前消息1123】能输出革命，才能卖LV包"
 description: "-"
-tags: []
+tag: []
 date: 1793098962
 bvid: BV1JHxg6FE2c
 ytid: XD_b2j8w05c
@@ -12,6 +12,8 @@ proofread: true
 大家好，2026年10月27日星期二，欢迎收看第1123期睡前消息，请静静介绍话题。
 
 10月17日，因为生活成本上涨和公共服务恶化，法国几十万人走上街头抗议。一些主要大城市，比如说巴黎，警察和抗议者都发生了激烈冲突。在中南部小城利摩日，抗议者烧毁了143年历史的市政厅。到了周末，10月25日，法国再次发生大规模群众运动，督工，你怎么评价？
+
+[法国内政部：1314人在新一轮抗议示威中被捕](https://www.xinhuanet.com/20261025/190b84e62b6a4249b67e4bc19a631721/c.html)
 
 ---
 
@@ -175,6 +177,8 @@ proofread: true
 
 债务多，每年要还的利息就越多，法国政府今年的利息是792亿欧元，明年是预计910亿欧元，相当于GDP的3%。
 
+[En 2025, le déficit public s’élève à 5,1 % du PIB, la dette publique à 115,6 % du PIB](https://www.insee.fr/fr/statistiques/8956575)
+
 所以法国政府要平衡预算，首先就要考虑压缩退休金。
 
 很多观众应该还有印象，法国上次爆发大规模抗议，就是2023年马克龙想要推行延迟退休。
@@ -188,6 +192,8 @@ proofread: true
 [【睡前消息981】纽约社会主义市长 对付封建地主](https://mdark.org/docs/btnews/0901_1000/btnews_0981)
 
 按照最新数据，法国学生每个月的房租开销平均是719欧元，如果住在巴黎大区的卫星城，要接近900欧元。
+
+[Les chiffres-clés du logement étudiant en France en 2026](https://www.locservice.fr/actualites/marche-logement-etudiant-france-2026-16110.html)
 
 现在法国的工资中位数也就是2300欧元，拿出40%租房吃饭，确实是压力沉重。
 
