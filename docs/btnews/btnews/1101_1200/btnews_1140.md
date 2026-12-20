@@ -2,7 +2,7 @@
 title: "【睡前消息1140】福建隧道火灾 零元面馆关门"
 description: "1 福建高速隧道火灾
 2 零元面馆关门后续"
-tags: []
+tag: []
 date: 1796553670
 bvid: BV1tBCMzhEaL
 ytid: b9ss3aSV1uM
