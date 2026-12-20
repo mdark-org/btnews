@@ -1,7 +1,7 @@
 ---
 title: "【睡前消息1131】暑假错过的那些事"
 description: "近期新闻回顾"
-tags: []
+tag: []
 date: 1794746425
 bvid: BV1zesH6dEHP
 ytid: kQrJYMtSHeI
