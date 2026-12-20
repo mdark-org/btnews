@@ -1,7 +1,7 @@
 ---
 title: "【睡前消息1006】适应信息集权时代——马督工对谈聂辉华（上）"
 description: "访谈中国人民大学经济学院聂辉华教授。"
-tags: []
+tag: []
 date: 1768555891
 bvid: BV1h3rkBgEmW
 index: "1006"
