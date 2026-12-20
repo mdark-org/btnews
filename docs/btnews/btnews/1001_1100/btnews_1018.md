@@ -119,6 +119,8 @@ proofread: true
 
 [喜讯！海城荣登2025中国县域经济百强榜-今日鞍山-鞍山市人民政府](https://web.archive.org/web/20250724025119/http://www.anshan.gov.cn/html/ASSZF/202507/0175331602028340.html)
 
+[政务公开重点工作-海城市](https://web.archive.org/web/20260122123326/http://haicheng.gov.cn/hcs/zwgkzdgz/zxjggk/jcbs/zfgzbg/glist.html)
+
 [辽宁海城购买“百强县”评价服务后实现上榜，成绩曾写入工作报告](https://m.thepaper.cn/newsDetail_forward_32416247)
 
 
