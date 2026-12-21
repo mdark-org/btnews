@@ -1,7 +1,7 @@
 ---
 title: "【睡前消息1130】海豹奖开席 一个老编辑的感慨"
 description: "简介：第0届海豹奖评点"
-tags: []
+tag: []
 date: 1794658574
 bvid: BV1wRsV6gEeF
 ytid: R-utBErit84
