@@ -1,7 +1,7 @@
 ---
 title: "【睡前消息1136】文艺无产阶级搞斗争  资深技术官僚加工资"
 description: "美国演员工会近期斗争回顾"
-tags: []
+tag: []
 date: 1795780438
 bvid: BV1wB1xzGEQH
 ytid: 1FN_XrGFPuM
@@ -14,6 +14,8 @@ proofread: true
 大家好，2026年11月27日星期五，欢迎收看1136期睡前消息，请静静介绍话题。
 
 10月份，美国演员工会董事会宣布，与执行董事邓肯·爱尔兰正式续约四年。本来邓肯的合同要2028年才到期，现在直接提升为工会CEO。邓肯上一份合同的年薪是110万美元，在工会内最高，这次的新合同还要加薪15%。到了11月，演员工会又宣布，要开除几千名会员，理由是这些人没有交每年200多美元的基本会费。给领导人发高薪，同时赶走不交钱的会员，这种工会为什么能存在？
+
+[Member Alert & FAQs: Resuming Regular Membership Rules and Dues Enforcement Nov. 1, 2026](https://www.sagaftra.org/member-alert-faqs-resuming-regular-membership-rules-and-dues-enforcement-nov-1-2026)
 
 [SAG-AFTRA Board Votes to Extend NED Duncan Crabtree-Ireland’s Contract; Updates Title to National Executive Director and Chief Executive Officer](https://www.sagaftra.org/sag-aftra-board-votes-extend-ned-duncan-crabtree-irelands-contract-updates-title-national-executive)
 
@@ -49,6 +51,8 @@ proofread: true
 
 但是，在奥萨蒂时代，演员工会靠人情关系已经运转了将近20年，早就形成了路径依赖。内部没有人会谈判，也争取不到什么有利条款。演员们半年不开工，最后拿到手的合同三年涨幅只有8%，连罢工的损失都不够。工会领导层自己也知道丢人，不敢公开谈判成果。
 
+[2000s | SAG-AFTRA](https://www.sagaftra.org/about/our-history/2000s)
+
 与此同时，影视公司趁着工会罢工跑到加拿大去建影视基地，费用更低，还不用跟工会分钱。没过几年，美国将近一半的广告不再使用工会会员了，演员又少了一部分收入。
 
 这个时候工会终于吸取了教训，开始招聘谈判专家和法务人才，邓肯因此进入工会，担任了法务顾问。在邓肯这些技术官僚进场的同一时间，演员工会也出现了派系斗争。因为强硬派上次罢工的结果太差，一部分演员认为罢工确实走不通，必须跟资方坐下来谈，组建了温和派。接下来十年，两派轮流上台，工会换了四个主席、八个执行董事，最短的一任只干了十天。
@@ -58,6 +62,8 @@ proofread: true
 虽然是强硬派把邓肯请进了工会，但是对于邓肯来说，强硬派动不动就要想罢工，风险不可控，还是温和派更对自己的胃口。很快，邓肯就抓住机会打击了强硬派。
 
 2005年底，强硬派在内部的大选又一次获胜，美剧《无耻之徒》的演员罗森伯格担任主席。在强硬派看来，过去五年因为温和派在阻挠，DVD分成和广告费的事情毫无进展，必须用罢工去震慑资方了。上次罢工结果不理想，这次那就要请一位罢工专家来指导。
+
+[ALAN ROSENBERG ELECTED PRESIDENT OF SAG](https://www.sagaftra.org/alan-rosenberg-elected-president-sag)
 
 正好同一时间，美国确实有一位罢工专家道格·艾伦做出了不错的成绩。这个道格·艾伦是退役的橄榄球运动员，在球员工会做了25年的副执行董事，也就是二把手。上世纪80年代，道格·艾伦组织了两次球员罢工，逼迫NFL联盟拿出六成的收入跟球员去分账。到了90年代，EA推出了NFL主题的电子游戏，道格·艾伦又出面跟EA去谈判，每年给球员又创收1亿美元。2007年，道格·艾伦被演员工会聘请当执行董事。
 
